@@ -1,0 +1,131 @@
+================================================================================
+FINNOVA BANK - KNOWLEDGE BASE DOCUMENT
+================================================================================
+Document ID    : FNV-KB-006
+Title          : Credit Cards, Rewards, Repayment Rules & Penalties
+Version        : v2.4
+Effective Date : 2026-01-15
+Last Reviewed  : 2026-10-01
+Category       : Card Products
+Language       : Bilingual (English / Arabic)
+Currency       : Nova Dinar (NVD) [Fictional]
+Disclaimer     : All credit limits, APRs, rewards, and fees are fictional.
+================================================================================
+
+[ENGLISH SECTION]
+
+1. CREDIT CARD TIERS COMPARISON
+------------------------------
+FinNova Bank issues three consumer credit cards denominated in Nova Dinar (NVD) [Fictional Currency]. All purchase APRs and cash advance APRs are variable rates tied to the FCMA Benchmark Rate.
+
++-----------------------+------------------+------------------+------------------+
+| Feature               | FinNova Core     | Gold Rewards     | Platinum Elite   |
++-----------------------+------------------+------------------+------------------+
+| Credit Limit (NVD)    | 2,000 – 15,000   | 10,000 – 50,000  | 35,000 – 150,000 |
+| Min Monthly Income    | 2,500 NVD        | 6,000 NVD        | 12,000 NVD*      |
+| Minimum Age           | 21 years         | 21 years         | 21 years         |
+| Annual Fee            | 0 NVD Year 1;    | 250 NVD          | 600 NVD          |
+|                       | 100 NVD Year 2+  |                  |                  |
+| Annual Fee Waiver     | Spend >= 12,000  | Spend >= 36,000  | Spend >= 80,000  |
+|                       | NVD / year       | NVD / year       | or Horizon Acct* |
+| Purchase APR (Var.)   | 18.00% p.a.      | 16.50% p.a.      | 14.50% p.a.      |
+| Cash Advance APR (Var)| 22.00% p.a.      | 21.00% p.a.      | 19.50% p.a.      |
+| Foreign Tx Fee        | 2.25%            | 2.25%            | 1.00%            |
++-----------------------+------------------+------------------+------------------+
+* Horizon Premium Account holders (see FNV-KB-002) qualify automatically for the Platinum Elite Card and receive a 100% waiver on the 600 NVD annual fee.
+
+2. REWARDS & CASHBACK PROGRAMS
+------------------------------
+A. FinNova Core Credit Card
+- Cashback: 1.0% cashback on supermarket/grocery and utility bill transactions.
+- Monthly Cashback Cap: 100 NVD per billing cycle.
+
+B. FinNova Gold Rewards Card
+- Points Earning: 2 NovaPoints per 1 NVD spent on dining, travel, and e-commerce; 1 NovaPoint per 1 NVD on all other retail purchases.
+- Redemption Rate: 1,000 NovaPoints = 10 NVD statement credit or partner airline voucher (effective 1.0%–2.0% return). Points expire after 24 months of account inactivity.
+
+C. FinNova Platinum Elite Card
+- Cashback: 3.0% cashback on international spend and travel bookings; 1.5% cashback on all other retail purchases.
+- Monthly Cashback Cap: 500 NVD per billing cycle.
+- Travel Perks: 6 complimentary airport lounge visits per calendar year for the primary cardholder.
+
+3. REPAYMENT RULES, FEES & PENALTIES
+------------------------------------
+- Interest-Free Grace Period: Up to 45 days on retail purchases, provided the full statement balance is paid on or before the payment due date. Cash advances have NO grace period (interest accrues from the transaction date).
+- Minimum Monthly Payment: 5% of the total statement balance or 50 NVD, whichever is greater.
+- Cash Advance Fee: 3.00% of the withdrawn amount (Minimum 25 NVD per transaction).
+- Late Payment Fee: 60 NVD flat penalty if the minimum payment is not received by the due date, plus daily interest accrual on unpaid balances.
+- Over-Limit Fee: 40 NVD per billing cycle if the outstanding balance exceeds the approved credit limit.
+- Card Replacement Fee (Lost/Damaged): 30 NVD (waived for Platinum Elite).
+
+4. WORKED CREDIT CARD EXAMPLE
+-----------------------------
+A Platinum Elite cardholder spends 10,000 NVD abroad in foreign currency during a billing cycle:
+- Foreign Transaction Fee (1.00%): 10,000 × 0.0100 = 100 NVD.
+- Cashback Earned (3.00% international): 10,000 × 0.0300 = 300 NVD (within the 500 NVD monthly cap).
+- Net Reward Benefit = 300 - 100 = +200 NVD net gain (assuming full balance is paid within the 45-day grace period).
+
+
+================================================================================
+[القسم العربي - ARABIC SECTION]
+================================================================================
+معرّف المستند   : FNV-KB-006
+العنوان        : البطاقات الائتمانية، المكافآت، قواعد السداد والغرامات
+الإصدار        : v2.4
+تاريخ السريان  : 2026-01-15
+آخر مراجعة     : 2026-10-01
+التصنيف        : منتجات البطاقات
+العملة         : دينار نوفا (NVD) [عملة افتراضية]
+إخلاء مسؤولية  : جميع الحدود الائتمانية ومعدلات الفائدة والمكافآت والرسوم افتراضية.
+
+1. مقارنة فئات البطاقات الائتمانية
+----------------------------------
+يُصدر بنك فين نوفا ثلاث بطاقات ائتمانية للأفراد مقوّمة بعملة دينار نوفا (NVD) [عملة افتراضية]، وتُعد جميع معدلات الفائدة السنوية (APR) للمشتريات والسحب النقدي معدلات متغيرة مرتبطة بسعر الفائدة المرجعي لـ FCMA.
+
++-----------------------+------------------+------------------+------------------+
+| الميزة                | فين نوفا الأساسية| الذهبية للمكافآت | البلاتينية النخبة|
++-----------------------+------------------+------------------+------------------+
+| الحد الائتماني (NVD)  | 2,000 – 15,000   | 10,000 – 50,000  | 35,000 – 150,000 |
+| الحد الأدنى للدخل     | 2,500 NVD        | 6,000 NVD        | 12,000 NVD*      |
+| الحد الأدنى للعمر     | 21 سنة           | 21 سنة           | 21 سنة           |
+| الرسوم السنوية        | 0 NVD السنة 1؛   | 250 NVD          | 600 NVD          |
+|                       | 100 NVD من 2+    |                  |                  |
+| شرط الإعفاء السنوي    | إنفاق >= 12,000  | إنفاق >= 36,000  | إنفاق >= 80,000  |
+|                       | NVD / سنة        | NVD / سنة        | أو حساب هورايزون*|
+| فائدة المشتريات (متغير)| 18.00% سنوياً    | 16.50% سنوياً    | 14.50% سنوياً    |
+| فائدة السحب النقدي    | 22.00% سنوياً    | 21.00% سنوياً    | 19.50% سنوياً    |
+| رسوم المعاملات الدولية| 2.25%            | 2.25%            | 1.00%            |
++-----------------------+------------------+------------------+------------------+
+* يتأهل أصحاب حساب هورايزون المميز (راجع FNV-KB-002) تلقائياً للحصول على البطاقة البلاتينية النخبة مع إعفاء كامل من رسومها السنوية البالغة 600 دينار نوفا.
+
+2. برامج المكافآت والاسترداد النقدي (الكاش باك)
+-----------------------------------------------
+أ. بطاقة فين نوفا الأساسية (Core)
+- الاسترداد النقدي: 1.0% كاش باك على مشتريات السوبرماركت والبقالة وسداد فواتير الخدمات.
+- الحد الأقصى الشهري: 100 دينار نوفا لكل دورة كشف حساب.
+
+ب. بطاقة فين نوفا الذهبية للمكافآت (Gold Rewards)
+- كسب النقاط: نقطتا NovaPoints لكل 1 دينار نوفا يُنفق في المطاعم والسفر والتسوق الإلكتروني، ونقطة واحدة لكل 1 دينار نوفا على باقي المشتريات.
+- قيمة الاستبدال: كل 1,000 نقطة NovaPoints = 10 دينار نوفا رصيداً في كشف الحساب أو قسيمة طيران (بعائد فعلي 1.0%–2.0%). تنتهي صلاحية النقاط بعد 24 شهراً من عدم استخدام البطاقة.
+
+ج. بطاقة فين نوفا البلاتينية النخبة (Platinum Elite)
+- الاسترداد النقدي: 3.0% كاش باك على المشتريات الدولية وحجوزات السفر، و1.5% على جميع المشتريات الأخرى.
+- الحد الأقصى الشهري: 500 دينار نوفا لكل دورة كشف حساب.
+- مزايا السفر: 6 زيارات مجانية سنوياً لصالات كبار الشخصيات في المطارات لحامل البطاقة الأساسي.
+
+3. قواعد السداد والرسوم والغرامات
+--------------------------------
+- فترة السماح بدون فوائد: تصل إلى 45 يوماً على المشتريات، بشرط سداد كامل رصيد كشف الحساب في موعد الاستحقاق أو قبله. لا توجد فترة سماح على عمليات السحب النقدي (تُحتسب الفائدة من تاريخ العملية).
+- الحد الأدنى للسداد الشهري: 5% من إجمالي رصيد كشف الحساب أو 50 دينار نوفا، أيهما أكبر.
+- رسوم السحب النقدي: 3.00% من المبلغ المسحوب (بحد أدنى 25 دينار نوفا للعملية).
+- غرامة التأخير في السداد: 60 دينار نوفا رسوماً مقطوعة في حال عدم سداد الحد الأدنى في موعد الاستحقاق، بالإضافة إلى احتساب الفائدة اليومية على الأرصدة غير المسددة.
+- رسوم تجاوز الحد الائتماني: 40 دينار نوفا لكل دورة كشف حساب إذا تجاوز الرصيد القائم الحد المعتمد.
+- رسوم استبدال البطاقة (فاقد/تالف): 30 دينار نوفا (مجاناً للبطاقة البلاتينية النخبة).
+
+4. مثال حسابي تطبيقي للبطاقة الائتمانية
+--------------------------------------
+أنفق حامل البطاقة البلاتينية النخبة مبلغ 10,000 دينار نوفا بعملة أجنبية خارج البلاد خلال دورة واحدة:
+- رسوم المعاملات الدولية (1.00%): 10,000 × 0.0100 = 100 دينار نوفا.
+- الكاش باك المكتسب (3.00% دولي): 10,000 × 0.0300 = 300 دينار نوفا (ضمن الحد الأقصى الشهري 500 دينار نوفا).
+- صافي العائد = 300 - 100 = +200 دينار نوفا صافي ربح (بافتراض سداد كامل الرصيد خلال فترة السماح البالغة 45 يوماً).
+================================================================================

@@ -1,0 +1,105 @@
+================================================================================
+FINNOVA BANK - KNOWLEDGE BASE DOCUMENT
+================================================================================
+Document ID    : FNV-KB-007
+Title          : Banking Policies, KYC, AML, Account Closure & Disputes
+Version        : v2.4
+Effective Date : 2026-01-15
+Last Reviewed  : 2026-10-01
+Category       : Policies & Compliance
+Language       : Bilingual (English / Arabic)
+Currency       : Nova Dinar (NVD) [Fictional]
+Disclaimer     : All regulatory thresholds, timelines, and policies are fictional.
+================================================================================
+
+[ENGLISH SECTION]
+
+1. ACCOUNT OPENING & KYC (KNOW YOUR CUSTOMER) REQUIREMENTS
+----------------------------------------------------------
+To comply with Fictional Central Monetary Authority (FCMA) regulations, all prospective customers must complete identity verification before account activation:
+- Mandatory Documents:
+  1. Valid National ID Card or Passport (minimum 3 months validity remaining).
+  2. Proof of Residence dated within the last 3 months (utility bill, lease agreement, or municipal tax receipt).
+  3. Proof of Income / Employment Letter (for Everyday Current, Horizon Premium, or Credit/Loan applications), OR a valid Student ID / University Enrollment Letter (for Youth & Student Account).
+- Digital Onboarding Cap: Accounts opened 100% remotely via the FinNova Mobile App using biometric selfie verification are subject to a temporary monthly deposit cap of 25,000 NVD until full Video-KYC or in-branch original document inspection is completed.
+
+2. DEPOSITS, WITHDRAWALS & CHECK CLEARING
+-----------------------------------------
+- Source of Funds Declaration: Any single cash deposit or cumulative daily cash deposit of 20,000 NVD or more at a branch or smart ATM requires a signed Source of Funds declaration.
+- Large Cash Withdrawals: Branch cash withdrawals of 25,000 NVD or more require at least 24 hours' advance notice to the branch.
+- Check Clearing Timelines:
+  * Internal FinNova-to-FinNova checks deposited before 01:00 PM clear same business day.
+  * Domestic interbank checks clear within 2 business days (T+2).
+
+3. TRANSFERS & AML (ANTI-MONEY LAUNDERING) SCREENING
+----------------------------------------------------
+- Domestic Cut-Off Time: Interbank transfers submitted before 03:30 PM (Sunday–Thursday) settle on the same business day; transfers after 03:30 PM or on weekends settle on the next business day.
+- Compliance Hold: Single or cumulative transfers of 50,000 NVD or more undergo automated AML screening, which may place a temporary compliance hold of up to 4 business hours for verification.
+
+4. DORMANT ACCOUNTS & ACCOUNT CLOSURE
+-------------------------------------
+- Dormancy Policy: A deposit account is classified as Dormant after 12 consecutive months with zero customer-initiated debit or credit transactions (automated interest credits and fee debits do not reset dormancy). Reactivation is free (0 NVD) via any branch or verified Video-KYC.
+- Account Closure Policy:
+  * Customers may request closure in-branch or via authenticated Web Portal request after settling all linked credit card balances, loans, and pending checks.
+  * Early Closure Fee: Closing an account within 6 months of its opening date incurs a 50 NVD early closure fee (waived after 6 months).
+  * Remaining positive balances are disbursed via free internal transfer, domestic interbank transfer, or cashier's check.
+
+5. DISPUTE RESOLUTION & CHARGEBACKS
+-----------------------------------
+- Reporting Window: Unauthorized card or digital banking transactions must be reported within 48 hours of discovery and no later than 30 calendar days from the statement date.
+- Channels: Call the 24/7 Fraud Hotline (+000-800-911-3466) or email disputes@finnovabank.example with the transaction reference ID.
+- Resolution Timelines:
+  * Provisional Credit: Issued within 5 business days for eligible unauthorized debit/credit card claims pending investigation.
+  * Final Resolution: Within 30 calendar days for domestic disputes and 45 calendar days for international/cross-border disputes.
+
+
+================================================================================
+[القسم العربي - ARABIC SECTION]
+================================================================================
+معرّف المستند   : FNV-KB-007
+العنوان        : السياسات المصرفية، اعرف عميلك (KYC)، الإغلاق والنزاعات
+الإصدار        : v2.4
+تاريخ السريان  : 2026-01-15
+آخر مراجعة     : 2026-10-01
+التصنيف        : السياسات والامتثال
+العملة         : دينار نوفا (NVD) [عملة افتراضية]
+إخلاء مسؤولية  : جميع الحدود التنظيمية والمدد الزمنية والسياسات المذكورة افتراضية.
+
+1. سياسة فتح الحسابات ومتطلبات اعرف عميلك (KYC)
+------------------------------------------------
+امتثالاً لتعليمات الهيئة النقدية المركزية الافتراضية (FCMA)، يتعين على جميع العملاء استيفاء إجراءات التحقق من الهوية قبل تفعيل الحساب:
+- المستندات الإلزامية:
+  1. بطاقة هوية وطنية أو جواز سفر ساري المفعول (بصلاحية لا تقل عن 3 أشهر).
+  2. إثبات عنوان سكن صادر خلال آخر 3 أشهر (فاتورة مرافق، عقد إيجار، أو إيصال ضريبي).
+  3. إثبات دخل أو خطاب عمل (للحساب الجاري اليومي، هورايزون المميز، أو طلبات التمويل والبطاقات)، أو بطاقة طالب/خطاب قيد جامعي (لحساب الشباب والطلاب).
+- سقف الفتح الرقمي الكامل: تخضع الحسابات المفتوحة إلكترونياً بنسبة 100% عبر تطبيق الهاتف (باستخدام التحقق البيومتري) لسقف إيداع شهري مؤقت قدره 25,000 دينار نوفا حتى استكمال التحقق المرئي (Video-KYC) أو مطابقة أصل المستندات في الفرع.
+
+2. سياسات الإيداع والسحب وتحصيل الشيكات
+--------------------------------------
+- إقرار مصدر الأموال: يتطلب أي إيداع نقدي منفرد أو تراكمي يومي بقيمة 20,000 دينار نوفا فأكثر في الفرع أو الصراف الذكي توقيع إقرار مصدر أموال.
+- السحوبات النقدية الكبيرة: تتطلب طلبات السحب النقدي من الفرع بمبلغ 25,000 دينار نوفا فأكثر إشعاراً مسبقاً للفرع قبل 24 ساعة على الأقل.
+- مدد مقاصة الشيكات:
+  * الشيكات الداخلية المسحوبة على فين نوفا والمودعة قبل الساعة 01:00 ظهراً تُحصّل في نفس يوم العمل.
+  * الشيكات المحلية المسحوبة على بنوك أخرى تُحصّل خلال يومي عمل (T+2).
+
+3. التحويلات وفحص مكافحة غسل الأموال (AML)
+-------------------------------------------
+- موعد القطع المحلي: التحويلات المحلية بين البنوك المرسلة قبل الساعة 03:30 عصراً (الأحد–الخميس) تُسوّى في نفس يوم العمل، وما بعدها أو خلال عطلة نهاية الأسبوع يُسوّى في يوم العمل التالي.
+- الفحص التنظيمي: تخضع التحويلات المنفردة أو التراكمية بقيمة 50,000 دينار نوفا فأكثر لفحص آلي لمكافحة غسل الأموال، مما قد يستغرق تعليقاً مؤقتاً للتحقق لمدة تصل إلى 4 ساعات عمل.
+
+4. الحسابات الراكدة وإغلاق الحسابات
+----------------------------------
+- سياسة الركود: يُصنّف حساب الإيداع كحساب راكد بعد مرور 12 شهراً متتالياً دون أي حركة سحب أو إيداع صادرة عن العميل (لا تُعد قيود الفائدة أو الرسوم التلقائية حركة نشطة). إعادة تفعيل الحساب مجانية (0 دينار نوفا) عبر أي فرع أو التحقق المرئي.
+- سياسة إغلاق الحساب:
+  * يحق للعميل طلب إغلاق الحساب من الفرع أو البوابة الإلكترونية بعد تسوية جميع التزامات البطاقات الائتمانية والقروض والشيكات المعلقة.
+  * رسوم الإغلاق المبكر: يُفرض رسم قدره 50 دينار نوفا عند إغلاق الحساب خلال أول 6 أشهر من تاريخ فتحه (ويُعفى بعد مرور 6 أشهر).
+  * يُصرف الرصيد المتبقي عبر تحويل داخلي مجاني أو تحويل محلي أو شيك مصرفي.
+
+5. تسوية النزاعات واسترداد المدفوعات (Chargebacks)
+--------------------------------------------------
+- مهلة الإبلاغ: يجب الإبلاغ عن أي معاملة غير مصرح بها على البطاقة أو القنوات الرقمية خلال 48 ساعة من اكتشافها، وبحد أقصى 30 يوماً تقويمياً من تاريخ كشف الحساب.
+- قنوات الإبلاغ: الاتصال بخط الاحتيال (3466-911-800-000+) أو مراسلة disputes@finnovabank.example مع إرفاق الرقم المرجعي للمعاملة.
+- مدد التسوية:
+  * الرصيد المؤقت (Provisional Credit): يُودع خلال 5 أيام عمل لمطالبات البطاقات المؤهلة لحين انتهاء التحقيق.
+  * القرار النهائي: خلال 30 يوماً تقويمياً للنزاعات المحلية، و45 يوماً تقويمياً للنزاعات الدولية.
+================================================================================

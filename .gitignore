@@ -1,0 +1,43 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- ML artifacts (large, regenerate locally) ----------
+models/
+data/processed/
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# ---------- Environment & secrets ----------
+.env
+.env.*
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+*.swp
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+
+# ---------- Streamlit ----------
+.streamlit/secrets.toml
+
+# ---------- Logs & test artifacts ----------
+*.log
+.pytest_cache/
+.coverage
+htmlcov/

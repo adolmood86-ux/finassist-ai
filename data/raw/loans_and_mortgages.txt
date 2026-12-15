@@ -1,0 +1,151 @@
+================================================================================
+FINNOVA BANK - KNOWLEDGE BASE DOCUMENT
+================================================================================
+Document ID    : FNV-KB-005
+Title          : Personal Loans, Home Mortgages & Repayment Policies
+Version        : v2.4
+Effective Date : 2026-01-15
+Last Reviewed  : 2026-10-01
+Category       : Lending & Credit
+Language       : Bilingual (English / Arabic)
+Currency       : Nova Dinar (NVD) [Fictional]
+Disclaimer     : All loan amounts, interest rates, and terms are fictional.
+================================================================================
+
+[ENGLISH SECTION]
+
+1. PERSONAL LOANS
+-----------------
+FinNova Personal Loans provide unsecured financing for education, medical expenses, travel, or debt consolidation, calculated on a reducing-balance basis.
+
+- Loan Amount: 5,000 NVD to 250,000 NVD.
+- Repayment Tenure: 12 to 60 months.
+- Interest Rates (Reducing Balance):
+  * Fixed Rate (12–36 months): 8.50% p.a.
+  * Fixed Rate (37–60 months): 9.25% p.a.
+  * Variable Rate (12–60 months): FCMA Benchmark (4.50%) + 3.75% = 8.25% p.a. currently.
+- Eligibility Criteria:
+  * Age: 21 to 60 years at application (maximum 65 years at loan maturity).
+  * Minimum Monthly Salary: 3,000 NVD.
+  * Employment Stability: Minimum 6 months with current employer.
+  * Debt-to-Income (DTI) Ratio: Total monthly debt obligations must not exceed 45% of net monthly income.
+- Fees:
+  * Processing Fee: 1.00% of approved loan amount (Min 150 NVD, Max 1,500 NVD).
+  * Early Settlement Fee: 2.00% of remaining principal balance.
+
+2. HOME LOANS (MORTGAGES)
+-------------------------
+FinNova Mortgages finance primary residential property purchases in Metropolis, Port Aurelia, Oasis Valley, and Northgate.
+
+- Loan Amount: 50,000 NVD to 2,500,000 NVD.
+- Loan-to-Value (LTV): Up to 80% of appraised property value (20% minimum down payment).
+- Repayment Tenure: 5 to 25 years (60 to 300 months).
+- Interest Rates (Reducing Balance):
+  * Hybrid Rate: 5.75% p.a. Fixed for the first 3 years, then Variable at FCMA Benchmark (4.50%) + 1.75% (currently 6.25% p.a.).
+  * Full Fixed Rate (5–15 year tenures only): 6.40% p.a.
+- Eligibility Criteria:
+  * Age: 23 to 60 years at application (maximum 65 years at maturity).
+  * Minimum Monthly Household Income: 8,000 NVD.
+  * Employment / Business History: Minimum 12 months.
+  * Maximum DTI Ratio: 50% of net monthly household income (including the mortgage installment).
+- Fees:
+  * Processing Fee: 0.75% of loan amount (capped at 5,000 NVD).
+  * Appraisal & Legal Documentation Fee: 1,200 NVD flat.
+  * Early Settlement Fee: 1.50% of remaining principal (waived entirely after Year 10).
+
+3. LATE PAYMENT POLICY (LOANS & MORTGAGES)
+------------------------------------------
+- Grace Period: 5 calendar days after the scheduled monthly due date.
+- Late Payment Penalty: 2.00% per month on the overdue installment amount, prorated daily after the 5-day grace period expires.
+- Administrative Reminder Fee: 35 NVD flat fee applied if an installment remains unpaid 15 days past the due date.
+- Credit Bureau Reporting: Delinquencies exceeding 30 days are reported to the National Credit Registry.
+
+4. WORKED LOAN & PENALTY EXAMPLES
+---------------------------------
+Example A (Personal Loan Processing Fee):
+A customer takes a 100,000 NVD Personal Loan for 36 months at 8.50% fixed:
+- Processing Fee = 1.00% × 100,000 = 1,000 NVD (within 150–1,500 NVD bounds).
+- Early Settlement after 18 months with 52,000 NVD principal remaining:
+  Early Settlement Fee = 2.00% × 52,000 = 1,040 NVD.
+
+Example B (Late Payment):
+If a monthly installment of 2,000 NVD is paid 20 days late (past the 5-day grace period):
+- Administrative Fee (>15 days overdue): 35 NVD.
+- Late Penalty (15 chargeable days after 5-day grace, or 20 days? Policy: prorated daily after grace period = 15 days at 2.00%/30 days):
+  2,000 × 0.02 × (15 / 30) = 20.00 NVD.
+- Total Extra Late Charge = 35 + 20 = 55.00 NVD.
+
+
+================================================================================
+[القسم العربي - ARABIC SECTION]
+================================================================================
+معرّف المستند   : FNV-KB-005
+العنوان        : القروض الشخصية، التمويل العقاري، وسياسات السداد
+الإصدار        : v2.4
+تاريخ السريان  : 2026-01-15
+آخر مراجعة     : 2026-10-01
+التصنيف        : الإقراض والتمويل
+العملة         : دينار نوفا (NVD) [عملة افتراضية]
+إخلاء مسؤولية  : جميع مبالغ القروض وأسعار الفائدة والشروط المذكورة افتراضية.
+
+1. القروض الشخصية
+-----------------
+توفر قروض فين نوفا الشخصية تمويلاً غير مضمون للأغراض التعليمية أو الطبية أو السفر أو توحيد الديون، وتُحتسب الفائدة على أساس الرصيد المتناقص.
+
+- مبلغ القرض: من 5,000 إلى 250,000 دينار نوفا.
+- مدة السداد: من 12 إلى 60 شهراً.
+- أسعار الفائدة (على الرصيد المتناقص):
+  * فائدة ثابتة (12–36 شهراً): 8.50% سنوياً.
+  * فائدة ثابتة (37–60 شهراً): 9.25% سنوياً.
+  * فائدة متغيرة (12–60 شهراً): سعر الفائدة المرجعي لـ FCMA (4.50%) + 3.75% = 8.25% سنوياً حالياً.
+- شروط الأهلية:
+  * العمر: من 21 إلى 60 عاماً عند التقديم (بحد أقصى 65 عاماً عند انتهاء القرض).
+  * الحد الأدنى للراتب الشهري: 3,000 دينار نوفا.
+  * الاستقرار الوظيفي: 6 أشهر على الأقل لدى جهة العمل الحالية.
+  * نسبة الاستقطاع إلى الدخل (DTI): يجب ألا تتجاوز الالتزامات الشهرية 45% من صافي الدخل الشهري.
+- الرسوم:
+  * رسوم المعالجة الإدارية: 1.00% من مبلغ القرض (بحد أدنى 150 وبحد أقصى 1,500 دينار نوفا).
+  * رسوم السداد المبكر: 2.00% من أصل المبلغ المتبقي.
+
+2. القروض العقارية (التمويل السكني)
+-----------------------------------
+يموّل بنك فين نوفا شراء الوحدات السكنية الأساسية في متروبوليس، بورت أوريليا، وادي الواحة، ونورث جيت.
+
+- مبلغ التمويل: من 50,000 إلى 2,500,000 دينار نوفا.
+- نسبة التمويل إلى القيمة (LTV): تصل إلى 80% من القيمة التقديرية للعقار (دفعة أولى لا تقل عن 20%).
+- مدة التمويل: من 5 إلى 25 سنة (60 إلى 300 شهراً).
+- أسعار الفائدة (على الرصيد المتناقص):
+  * الفائدة الهجينة: 5.75% سنوياً ثابتة لأول 3 سنوات، ثم متغيرة بمعدل FCMA (4.50%) + 1.75% (حالياً 6.25% سنوياً).
+  * الفائدة الثابتة الكاملة (لمدد 5–15 سنة فقط): 6.40% سنوياً.
+- شروط الأهلية:
+  * العمر: من 23 إلى 60 عاماً عند التقديم (بحد أقصى 65 عاماً عند الاستحقاق النهائي).
+  * الحد الأدنى لدخل الأسرة الشهري: 8,000 دينار نوفا.
+  * الخبرة الوظيفية أو النشاط التجاري: 12 شهراً على الأقل.
+  * الحد الأقصى لنسبة الاستقطاع (DTI): 50% من صافي دخل الأسرة الشهري شاملاً القسط العقاري.
+- الرسوم:
+  * رسوم المعالجة: 0.75% من مبلغ التمويل (بحد أقصى 5,000 دينار نوفا).
+  * رسوم التقييم العقاري والشؤون القانونية: 1,200 دينار نوفا مقطوعة.
+  * رسوم السداد المبكر: 1.50% من الرصيد المتبقي (تُعفى بالكامل بعد السنة العاشرة).
+
+3. سياسة التأخير في السداد (القروض والتمويل العقاري)
+---------------------------------------------------
+- فترة السماح: 5 أيام تقويمية بعد تاريخ الاستحقاق الشهري المجدول.
+- غرامة التأخير: 2.00% شهرياً على مبلغ القسط المتأخر، وتُحتسب يومياً بشكل تناسبي بعد انقضاء فترة السماح البالغة 5 أيام.
+- رسوم الإشعار الإداري: 35 دينار نوفا رسوماً ثابتة تُطبق إذا تأخر سداد القسط لأكثر من 15 يوماً عن تاريخ الاستحقاق.
+- التقارير الائتمانية: يتم الإبلاغ عن حالات التعثر التي تتجاوز 30 يوماً إلى السجل الائتماني الوطني.
+
+4. أمثلة تطبيقية على القروض وغرامات التأخير
+-------------------------------------------
+المثال أ (رسوم القرض الشخصي):
+حصل عميل على قرض شخصي بقيمة 100,000 دينار نوفا لمدة 36 شهراً بفائدة ثابتة 8.50%:
+- رسوم المعالجة = 1.00% × 100,000 = 1,000 دينار نوفا (ضمن الحد الأدنى 150 والأقصى 1,500).
+- في حال السداد المبكر بعد 18 شهراً وبقاء 52,000 دينار نوفا من الأصل:
+  رسوم السداد المبكر = 2.00% × 52,000 = 1,040 دينار نوفا.
+
+المثال ب (غرامة التأخير):
+إذا تأخر سداد قسط شهري قيمته 2,000 دينار نوفا لمدة 20 يوماً عن تاريخ الاستحقاق:
+- رسوم الإشعار الإداري (تأخير > 15 يوماً): 35 دينار نوفا.
+- غرامة التأخير (15 يوماً خاضعة للغرامة بعد خصم 5 أيام سماح، بمعدل 2.00% شهرياً/30 يوماً):
+  2,000 × 0.02 × (15 ÷ 30) = 20.00 دينار نوفا.
+- إجمالي الرسوم والغرامات الإضافية = 35 + 20 = 55.00 دينار نوفا.
+================================================================================

@@ -1,0 +1,127 @@
+================================================================================
+FINNOVA BANK - KNOWLEDGE BASE DOCUMENT
+================================================================================
+Document ID    : FNV-KB-001
+Title          : Bank Profile, Overview, Branches & Contact Channels
+Version        : v2.4
+Effective Date : 2026-01-15
+Last Reviewed  : 2026-10-01
+Category       : Corporate Profile & Channels
+Language       : Bilingual (English / Arabic)
+Currency       : Nova Dinar (NVD) [Fictional]
+Disclaimer     : All entities, figures, rates, and contact details are fictional.
+================================================================================
+
+[ENGLISH SECTION]
+
+1. BANK OVERVIEW & MISSION
+--------------------------
+FinNova Bank is a modern, technology-driven retail and commercial bank founded in 2018 and headquartered in Metropolis. Regulated by the Fictional Central Monetary Authority (FCMA), FinNova Bank serves over 420,000 active customers—comprising approximately 395,000 retail clients and 25,000 small-to-medium enterprises (SMEs)—as of Q3 2026.
+
+- Mission Statement: To deliver transparent, accessible, and secure financial services with zero hidden fees, combining intuitive digital banking with reliable human support.
+- Vision Statement: To set the benchmark for customer-centric banking in Metropolis through real-time digital infrastructure and responsible lending.
+- Functional Currency: All domestic accounts, deposits, loans, and cards are denominated in Nova Dinar (NVD) [Fictional Currency].
+
+2. CORE BANKING SERVICES
+------------------------
+FinNova Bank provides a comprehensive suite of personal and digital financial products:
+- Deposit Accounts: Everyday Current Account, Smart Saver Account, Youth & Student Account, Horizon Premium Account, and Fixed Term Certificates (6, 12, and 24 months).
+- Lending & Mortgages: Fixed and variable Personal Loans, and long-term Home Loans (Mortgages).
+- Payment Cards: Classic and Student Debit Cards, plus three Credit Card tiers (FinNova Core, Gold Rewards, and Platinum Elite).
+- Digital & Remittance Services: Mobile Banking App, Web Portal, USSD QuickPay (*882#), domestic interbank transfers, and international SWIFT wire transfers.
+
+3. PHYSICAL BRANCHES & ATM NETWORK
+----------------------------------
+FinNova Bank operates 18 physical branches across 4 cities, supported by 145 FinNova ATMs nationwide (including 42 smart cash-deposit ATMs).
+
++------------------+-------------------+---------------------------------------------+
+| City             | Number of Branches| Key Flagship / Operating Hours              |
++------------------+-------------------+---------------------------------------------+
+| Metropolis       | 8                 | FinNova Tower (45 Al-Horreya Ave, New       |
+|                  |                   | Meridian District) - Main Flagship          |
+| Port Aurelia     | 4                 | Port Aurelia Central Branch                 |
+| Oasis Valley     | 3                 | Oasis Valley Plaza Branch                   |
+| Northgate        | 3                 | Northgate Commerce Center Branch            |
++------------------+-------------------+---------------------------------------------+
+
+Standard Branch Operating Hours:
+- Sunday to Thursday: 08:30 AM – 04:00 PM
+- Friday: Closed
+- Saturday: Closed (Exception: FinNova Tower Flagship Branch in Metropolis is open Saturdays from 10:00 AM – 02:00 PM for teller and advisory services).
+
+4. DIGITAL BANKING CHANNELS
+---------------------------
+- FinNova Mobile App: Available on iOS (15.0+) and Android (11.0+).
+- FinNova Web Portal: Accessible 24/7 at https://portal.finnovabank.example
+- USSD QuickPay: Dial *882# for balance checks, airtime top-ups, and small internal transfers up to 500 NVD/day without internet access.
+
+5. OFFICIAL CONTACT CHANNELS
+----------------------------
+- 24/7 Customer Care Hotline : +000-800-346-6682 (+000-800-FINNOVA)
+- Fraud & Lost Card Hotline  : +000-800-911-3466 (24/7 immediate card blocking)
+- General Support Email      : support@finnovabank.example
+- Disputes & Escalations     : disputes@finnovabank.example
+- Headquarters Address       : FinNova Tower, 45 Al-Horreya Avenue, New Meridian District, Metropolis
+
+
+================================================================================
+[القسم العربي - ARABIC SECTION]
+================================================================================
+معرّف المستند   : FNV-KB-001
+العنوان        : نبذة عن البنك، الفروع، وقنوات التواصل
+الإصدار        : v2.4
+تاريخ السريان  : 2026-01-15
+آخر مراجعة     : 2026-10-01
+التصنيف        : الملف التعريفي والقنوات
+العملة         : دينار نوفا (NVD) [عملة افتراضية]
+إخلاء مسؤولية  : جميع الجهات والأرقام والأسعار وقنوات الاتصال الواردة هنا افتراضية لأغراض الاختبار.
+
+1. نبذة عن بنك فين نوفا ورسالته
+------------------------------
+تأسس بنك فين نوفا (FinNova Bank) عام 2018 كمؤسسة مصرفية حديثة تعتمد على التكنولوجيا في تقديم خدمات الأفراد والشركات، ويقع مقره الرئيسي في مدينة متروبوليس. يخضع البنك لرقابة الهيئة النقدية المركزية الافتراضية (FCMA)، ويخدم أكثر من 420,000 عميل نشط حتى الربع الثالث من عام 2026 (نحو 395,000 عميل من الأفراد و25,000 من المنشآت الصغيرة والمتوسطة).
+
+- رسالة البنك: تقديم خدمات مالية شفافة وآمنة وسهلة الوصول دون رسوم خفية، عبر الدمج بين الحلول الرقمية المتطورة والدعم البشري الموثوق.
+- رؤية البنك: إرساء معيار ريادي للعمل المصرفي المتمحور حول العميل في متروبوليس من خلال بنية رقمية فورية وتمويل مسؤول.
+- العملة المعتمدة: جميع الحسابات والودائع والقروض والبطاقات المحلية مقوّمة بعملة دينار نوفا (NVD) [عملة افتراضية].
+
+2. الخدمات المصرفية الأساسية
+----------------------------
+يوفر بنك فين نوفا باقة متكاملة من المنتجات المالية للأفراد:
+- حسابات الإيداع: الحساب الجاري اليومي، حساب التوفير الذكي، حساب الشباب والطلاب، حساب هورايزون المميز، وشهادات الإيداع لأجل الثابتة (6 و12 و24 شهراً).
+- التمويل والقروض: القروض الشخصية (بفائدة ثابتة أو متغيرة)، والقروض العقارية (التمويل السكني) طويلة الأجل.
+- بطاقات الدفع: بطاقات الخصم المباشر (الكلاسيكية وللطلاب)، وثلاث فئات من البطاقات الائتمانية (فين نوفا الأساسية، الذهبية للمكافآت، والبلاتينية النخبة).
+- الخدمات الرقمية والتحويلات: تطبيق الهاتف المحمول، البوابة الإلكترونية، خدمة الدفع السريع عبر USSD (*882#)، التحويلات المحلية بين البنوك، والتحويلات الدولية عبر شبكة سويفت (SWIFT).
+
+3. شبكة الفروع وأجهزة الصراف الآلي
+----------------------------------
+يمتلك بنك فين نوفا 18 فرعاً فعلياً موزعة على 4 مدن، تدعمها شبكة تضم 145 جهاز صراف آلي (ATM) في أنحاء البلاد، من بينها 42 جهازاً ذكياً يدعم الإيداع النقدي الفوري.
+
++------------------+--------------+----------------------------------------------+
+| المدينة          | عدد الفروع   | الفرع الرئيسي وساعات العمل                   |
++------------------+--------------+----------------------------------------------+
+| متروبوليس        | 8            | برج فين نوفا (45 شارع الحرية، حي ميريديان    |
+|                  |              | الجديد) - الفرع الرئيسي                      |
+| بورت أوريليا     | 4            | فرع بورت أوريليا المركزي                     |
+| وادي الواحة      | 3            | فرع واحة بلازا                               |
+| نورث جيت         | 3            | فرع مركز نورث جيت التجاري                    |
++------------------+--------------+----------------------------------------------+
+
+ساعات العمل الرسمية للفروع:
+- من الأحد إلى الخميس: من 08:30 صباحاً حتى 04:00 عصراً.
+- الجمعة: عطلة رسمية.
+- السبت: عطلة رسمية (باستثناء الفرع الرئيسي في برج فين نوفا بمتروبوليس، حيث يفتح أبوابه يوم السبت من 10:00 صباحاً حتى 02:00 ظهراً لخدمات الصرافين والاستشارات).
+
+4. القنوات المصرفية الرقمية
+---------------------------
+- تطبيق فين نوفا للهاتف المحمول: متاح لنظامي iOS (الإصدار 15.0 فأحدث) وAndroid (الإصدار 11.0 فأحدث).
+- البوابة الإلكترونية للويب: متاحة على مدار الساعة عبر الرابط https://portal.finnovabank.example
+- خدمة USSD السريعة: عبر الرمز *882# للاستعلام عن الرصيد، شحن الرصيد، وإجراء تحويلات داخلية صغيرة بحد أقصى 500 دينار نوفا يومياً دون الحاجة للإنترنت.
+
+5. قنوات التواصل الرسمية
+------------------------
+- مركز الاتصال على مدار الساعة   : 6682-346-800-000+ (FINNOVA-800-000+)
+- خط الإبلاغ عن الاحتيال وفقدان البطاقات (24/7): 3466-911-800-000+
+- البريد الإلكتروني للدعم العام   : support@finnovabank.example
+- بريد النزاعات والشكاوى          : disputes@finnovabank.example
+- عنوان المقر الرئيسي            : برج فين نوفا، 45 شارع الحرية، حي ميريديان الجديد، متروبوليس
+================================================================================

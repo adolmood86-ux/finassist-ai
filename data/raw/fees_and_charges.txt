@@ -1,0 +1,138 @@
+================================================================================
+FINNOVA BANK - KNOWLEDGE BASE DOCUMENT
+================================================================================
+Document ID    : FNV-KB-004
+Title          : Schedule of Fees, Service Charges & Penalties
+Version        : v2.4
+Effective Date : 2026-01-15
+Last Reviewed  : 2026-10-01
+Category       : Fees & Tariffs
+Language       : Bilingual (English / Arabic)
+Currency       : Nova Dinar (NVD) [Fictional]
+Disclaimer     : All fees, tariffs, and penalty amounts are fictional.
+================================================================================
+
+[ENGLISH SECTION]
+
+1. ACCOUNT MAINTENANCE & TRANSACTION FEES
+-----------------------------------------
++----------------------------------------+-------------------+------------------+
+| Fee Description                        | Standard Charge   | Exceptions       |
++----------------------------------------+-------------------+------------------+
+| Everyday Current Below-Min Fee (<1,000)| 15 NVD / month    | 0 if avg >=1,000 |
+| Smart Saver Below-Min Fee (<2,000)     | 20 NVD / month    | 0 if avg >=2,000 |
+| Youth & Student Maintenance Fee        | 0 NVD (Free)      | Always free      |
+| Horizon Premium Below-Min Fee (<50,000)| 75 NVD / month    | 0 if salary>=12k |
+| Smart Saver Excess Withdrawal (5th+/mo)| 10 NVD / tx       | First 4 free/mo  |
+| Early Account Closure (< 6 months)     | 50 NVD            | 0 after 6 months |
+| Dormant Account Reactivation           | 0 NVD (Free)      | N/A              |
++----------------------------------------+-------------------+------------------+
+
+2. ATM & DEBIT CARD CHARGES
+---------------------------
+- FinNova ATM Withdrawal & Balance Inquiry: 0 NVD (Free).
+- Domestic Other-Bank ATM Withdrawal: 5 NVD per transaction (Horizon Premium receives 2 free other-bank ATM withdrawals per calendar month).
+- International ATM Withdrawal: 25 NVD flat fee + 2.00% foreign exchange (FX) conversion markup.
+- Initial Debit Card Issuance: 0 NVD (Free).
+- Debit Card Replacement (Lost, Stolen, or Damaged): 30 NVD (Free for Horizon Premium).
+
+3. DOMESTIC & INTERNATIONAL TRANSFERS
+-------------------------------------
++----------------------------------------+--------------------------------------+
+| Transfer Type                          | Fee Structure                        |
++----------------------------------------+--------------------------------------+
+| FinNova-to-FinNova (Internal)          | 0 NVD (Free)                         |
+| Domestic Interbank (App / Web)         | 5 NVD (2.50 NVD Youth/Student;       |
+|                                        | 0 NVD Horizon Premium)               |
+| Domestic Interbank (In-Branch)         | 15 NVD                               |
+| Outgoing International SWIFT Wire      | 0.25% of amount (Min 35 NVD,         |
+|                                        | Max 150 NVD) + 25 NVD correspondent  |
+|                                        | bank fee (OUR option)*               |
+| Incoming International SWIFT Wire      | 15 NVD flat                          |
++----------------------------------------+--------------------------------------+
+* Horizon Premium Account holders receive 2 free outgoing SWIFT transfers per calendar month (the 0.25% bank commission is waived; the 25 NVD correspondent fee still applies if the sender selects the OUR charge option).
+
+4. MISCELLANEOUS SERVICE CHARGES & PENALTIES
+--------------------------------------------
+- Returned / Bounced Check Fee (Insufficient Funds): 75 NVD per check.
+- Additional Checkbook (25 leaves, beyond 1 free/year): 25 NVD.
+- Paper Statement Printed at Branch: 10 NVD per statement (PDF e-Statements via App/Web are always 0 NVD).
+- Official Balance Certificate / Audit Letter: 20 NVD.
+
+Note: Loan processing/late fees are detailed in FNV-KB-005, and Credit Card annual/cash-advance/late fees are detailed in FNV-KB-006.
+
+5. FEE CALCULATION EXAMPLE
+--------------------------
+Suppose an Everyday Current Account holder sends an outgoing international SWIFT wire of 20,000 NVD (selecting OUR):
+- Commission: 0.25% × 20,000 = 50 NVD (within Min 35 NVD and Max 150 NVD).
+- Correspondent Bank Fee (OUR): 25 NVD.
+- Total Transfer Cost = 50 + 25 = 75 NVD.
+If the same transfer is sent by a Horizon Premium customer (within their 2 free monthly SWIFT allowance), the 50 NVD commission is waived, leaving only 25 NVD.
+
+
+================================================================================
+[القسم العربي - ARABIC SECTION]
+================================================================================
+معرّف المستند   : FNV-KB-004
+العنوان        : جدول الرسوم، العمولات المصرفية، والغرامات
+الإصدار        : v2.4
+تاريخ السريان  : 2026-01-15
+آخر مراجعة     : 2026-10-01
+التصنيف        : الرسوم والتعريفات
+العملة         : دينار نوفا (NVD) [عملة افتراضية]
+إخلاء مسؤولية  : جميع الرسوم والعمولات والغرامات المذكورة في هذا المستند افتراضية.
+
+1. رسوم صيانة الحسابات والمعاملات
+---------------------------------
++----------------------------------------+-------------------+------------------+
+| وصف الرسوم                             | التعريفة القياسية | الاستثناءات      |
++----------------------------------------+-------------------+------------------+
+| انخفاض رصيد الجاري اليومي (<1,000)     | 15 NVD / شهر      | مجاناً >= 1,000  |
+| انخفاض رصيد التوفير الذكي (<2,000)     | 20 NVD / شهر      | مجاناً >= 2,000  |
+| رسوم صيانة حساب الشباب والطلاب         | 0 NVD (مجاني)     | مجاني دائماً     |
+| انخفاض رصيد هورايزون المميز (<50,000)  | 75 NVD / شهر      | مجاناً راتب>=12k |
+| سحب إضافي في التوفير الذكي (السحب 5+)  | 10 NVD / عملية    | أول 4 مجاناً/شهر |
+| إغلاق الحساب مبكراً (أقل من 6 أشهر)    | 50 NVD            | مجاناً بعد 6 أشهر|
+| إعادة تفعيل الحساب الراكد              | 0 NVD (مجاني)     | لا ينطبق         |
++----------------------------------------+-------------------+------------------+
+
+2. رسوم الصراف الآلي (ATM) وبطاقات الخصم المباشر
+------------------------------------------------
+- السحب والاستعلام من صرافات فين نوفا: 0 دينار نوفا (مجاني).
+- السحب من صراف بنك محلي آخر: 5 دينار نوفا لكل عملية (يحصل عميل هورايزون المميز على عمليتي سحب مجانيتين شهرياً).
+- السحب الدولي من الصراف الآلي: 25 دينار نوفا رسوماً ثابتة + 2.00% هامش تحويل عملات.
+- إصدار بطاقة الخصم المباشر لأول مرة: 0 دينار نوفا (مجاني).
+- استبدال بطاقة الخصم المباشر (فاقد/تالف/مسروق): 30 دينار نوفا (مجاناً لعملاء هورايزون المميز).
+
+3. التحويلات المالية المحلية والدولية
+------------------------------------
++----------------------------------------+--------------------------------------+
+| نوع التحويل                            | هيكل الرسوم                          |
++----------------------------------------+--------------------------------------+
+| تحويل داخلي (داخل فين نوفا)            | 0 NVD (مجاني)                        |
+| تحويل محلي لبنك آخر (تطبيق / ويب)      | 5 NVD (2.50 NVD للشباب والطلاب؛      |
+|                                        | 0 NVD لهورايزون المميز)              |
+| تحويل محلي لبنك آخر (من الفرع)         | 15 NVD                               |
+| تحويل دولي صادر (SWIFT)                | 0.25% من المبلغ (أدنى 35 NVD، أقصى   |
+|                                        | 150 NVD) + 25 NVD رسوم مراسل (OUR)*  |
+| تحويل دولي وارد (SWIFT)                | 15 NVD رسوم ثابتة                    |
++----------------------------------------+--------------------------------------+
+* يتمتع عملاء حساب هورايزون المميز بتحويلين دوليين مجانيين شهرياً (تُعفى عمولة 0.25%، بينما تظل رسوم البنك المراسل البالغة 25 دينار نوفا سارية عند اختيار خيار OUR).
+
+4. رسوم الخدمات الأخرى والغرامات
+--------------------------------
+- رسوم الشيك المرتجع (لعدم كفاية الرصيد): 75 دينار نوفا لكل شيك.
+- دفتر شيكات إضافي (25 ورقة بعد الدفتر السنوي المجاني): 25 دينار نوفا.
+- كشف حساب ورقي مطبوع من الفرع: 10 دينار نوفا لكل كشف (كشوف الحساب الإلكترونية PDF عبر التطبيق مجانية دائماً).
+- شهادة رصيد رسمية / خطاب مراجعة: 20 دينار نوفا.
+
+ملاحظة: رسوم معالجة القروض وتأخير السداد مفصلة في FNV-KB-005، ورسوم البطاقات الائتمانية مفصلة في FNV-KB-006.
+
+5. مثال توضيحي لاحتساب الرسوم
+-----------------------------
+إذا أرسل عميل الحساب الجاري اليومي تحويلاً دولياً صادراً (SWIFT) بقيمة 20,000 دينار نوفا (بخيار OUR):
+- عمولة البنك: 0.25% × 20,000 = 50 دينار نوفا (ضمن الحد الأدنى 35 والأقصى 150).
+- رسوم البنك المراسل (OUR): 25 دينار نوفا.
+- إجمالي التكلفة = 50 + 25 = 75 دينار نوفا.
+وإذا أرسل عميل هورايزون المميز نفس التحويل ضمن حصة التحويلين المجانيين شهرياً، يُعفى من عمولة الـ 50 دينار نوفا ويدفع 25 دينار نوفا فقط.
+================================================================================

@@ -1,0 +1,95 @@
+================================================================================
+FINNOVA BANK - KNOWLEDGE BASE DOCUMENT
+================================================================================
+Document ID    : FNV-KB-010
+Title          : General Banking Terms, Conditions, Liability & Privacy
+Version        : v2.4
+Effective Date : 2026-01-15
+Last Reviewed  : 2026-10-01
+Category       : Legal, Liability & Privacy
+Language       : Bilingual (English / Arabic)
+Currency       : Nova Dinar (NVD) [Fictional]
+Disclaimer     : All legal clauses, liability caps, and terms are fictional.
+================================================================================
+
+[ENGLISH SECTION]
+
+1. GENERAL TERMS & GOVERNING LAW
+--------------------------------
+These General Terms and Conditions govern all retail accounts, cards, loans, and digital banking services provided by FinNova Bank. All agreements are governed by the laws of Metropolis and the supervisory regulations of the Fictional Central Monetary Authority (FCMA). All monetary obligations are settled in Nova Dinar (NVD) [Fictional Currency].
+
+2. CUSTOMER RESPONSIBILITIES
+----------------------------
+By maintaining an account or product with FinNova Bank, the customer agrees to:
+- Provide accurate, complete, and truthful KYC documentation and promptly notify the bank within 14 calendar days of any change in residential address, employment, or registered mobile number.
+- Safeguard all PINs, passwords, Soft Tokens, and SMS OTPs. Never disclose authentication credentials to any third party, including individuals claiming to be FinNova staff.
+- Review monthly e-Statements and report any discrepancies or unauthorized activity within 30 calendar days of the statement date (and within 48 hours of discovery).
+
+3. BANK RIGHTS, RATE CHANGES & SERVICE LIMITATIONS
+--------------------------------------------------
+- Rate & Fee Modifications: FinNova Bank may adjust variable interest rates, fees, or transaction limits by providing at least 30 calendar days' advance written notice via email or in-app notification. Fixed Term Certificate rates remain locked until maturity.
+- Account Freeze & Restriction: FinNova Bank reserves the right to temporarily freeze or restrict any account without prior notice if required by FCMA directives, court orders, or suspected AML/fraud activity.
+- Scheduled Maintenance: Digital channels may undergo scheduled maintenance between 01:00 AM and 04:00 AM on Fridays with 24 hours' prior in-app notice.
+
+4. LIABILITY & ZERO-LIABILITY PROTECTION
+----------------------------------------
+- Zero Liability After Reporting: Once a customer reports a lost, stolen, or compromised card or digital credential to +000-800-911-3466, the customer bears zero (0 NVD) liability for any subsequent unauthorized transactions.
+- Pre-Reporting Liability: If unauthorized card transactions occur prior to reporting due to customer negligence (e.g., delayed reporting beyond 48 hours of discovery), customer liability is capped at 500 NVD.
+- Credential Sharing Exception: Zero-liability protection does NOT apply if the customer voluntarily shared their PIN, password, or OTP with a third party or acted fraudulently; in such cases, the customer bears full financial liability.
+
+5. DATA PRIVACY & RECORD RETENTION
+----------------------------------
+- Encryption & Security: All personal and financial data is encrypted in transit (TLS 1.3) and at rest (AES-256).
+- Third-Party Sharing: FinNova Bank does not sell customer data to third parties. Data is shared only with authorized payment networks, credit bureaus (for delinquencies > 30 days), or regulators as mandated by law.
+- Data Retention: In accordance with FCMA statutory rules, FinNova Bank retains customer identity and transaction records for 7 years following account closure.
+
+6. FORCE MAJEURE & SEVERABILITY
+-------------------------------
+FinNova Bank shall not be liable for service interruptions caused by events beyond its reasonable control (natural disasters, telecommunications outages, or regulatory actions). If any clause herein is held invalid, the remaining provisions remain in full force.
+
+
+================================================================================
+[القسم العربي - ARABIC SECTION]
+================================================================================
+معرّف المستند   : FNV-KB-010
+العنوان        : الشروط والأحكام العامة، المسؤولية القانونية، والخصوصية
+الإصدار        : v2.4
+تاريخ السريان  : 2026-01-15
+آخر مراجعة     : 2026-10-01
+التصنيف        : الشروط القانونية والخصوصية
+العملة         : دينار نوفا (NVD) [عملة افتراضية]
+إخلاء مسؤولية  : جميع البنود القانونية وحدود المسؤولية والشروط المذكورة افتراضية.
+
+1. الأحكام العامة والقانون الحاكم
+--------------------------------
+تحكم هذه الشروط والأحكام العامة جميع حسابات الأفراد والبطاقات والقروض والخدمات الرقمية المقدمة من بنك فين نوفا. وتخضع جميع الاتفاقيات لقوانين متروبوليس واللوائح الرقابية للهيئة النقدية المركزية الافتراضية (FCMA)، وتُسوّى جميع الالتزامات المالية بعملة دينار نوفا (NVD) [عملة افتراضية].
+
+2. التزامات ومسؤوليات العميل
+----------------------------
+يلتزم العميل طوال فترة تعامله مع بنك فين نوفا بما يلي:
+- تقديم بيانات ومستندات اعرف عميلك (KYC) بدقة وصدق، وإخطار البنك خلال 14 يوماً تقويمياً بأي تغيير في عنوان السكن أو جهة العمل أو رقم الجوال المسجل.
+- الحفاظ التام على سرية الأرقام السرية وكلمات المرور ورموز الأمان (Soft Token) ورموز التحقق (OTP)، وعدم مشاركتها مع أي طرف ثالث حتى لو ادعى أنه من موظفي البنك.
+- مراجعة كشوف الحساب الشهرية والإبلاغ عن أي أخطاء أو عمليات غير مصرح بها خلال 30 يوماً تقويمياً من تاريخ الكشف (وخلال 48 ساعة من الاكتشاف).
+
+3. حقوق البنك، تعديل الأسعار، وقيود الخدمة
+-----------------------------------------
+- تعديل الأسعار والرسوم: يحق لبنك فين نوفا تعديل أسعار الفائدة المتغيرة أو الرسوم أو حدود المعاملات بعد إشعار العميل كتابياً قبل 30 يوماً تقويمياً على الأقل عبر البريد الإلكتروني أو إشعارات التطبيق. وتظل أسعار شهادات الإيداع الثابتة محمية حتى تاريخ الاستحقاق.
+- تجميد الحسابات: يحتفظ البنك بحق تجميد أو تقييد أي حساب مؤقتاً دون إشعار مسبق استجابةً لأوامر قضائية أو تعليمات FCMA أو للاشتباه في غسل الأموال أو الاحتيال.
+- الصيانة الدورية: قد تخضع القنوات الرقمية لصيانة مجدولة أيام الجمعة بين الساعة 01:00 و04:00 فجراً مع إشعار مسبق في التطبيق قبل 24 ساعة.
+
+4. المسؤولية المالية والحماية الصفرية (Zero-Liability)
+-----------------------------------------------------
+- الإعفاء التام بعد الإبلاغ: بمجرد إبلاغ العميل عن فقدان أو سرقة أو اختراق البطاقة أو بيانات الدخول عبر الرقم 3466-911-800-000+، تنتفي مسؤوليته تماماً (0 دينار نوفا) عن أي معاملات غير مصرح بها لاحقة.
+- المسؤولية قبل الإبلاغ: في حال وقوع معاملات غير مصرح بها قبل الإبلاغ نتيجة تقصير العميل (مثل التأخر عن مهلة الـ 48 ساعة من الاكتشاف)، تُحدد مسؤولية العميل بحد أقصى قدره 500 دينار نوفا.
+- استثناء مشاركة البيانات: لا تسري الحماية الصفرية إذا شارك العميل رقمه السري أو كلمة المرور أو رمز OTP طواعيةً مع طرف ثالث أو ثبت تورطه في احتيال، وفي هذه الحالة يتحمل العميل كامل المسؤولية المالية.
+
+5. خصوصية البيانات والاحتفاظ بالسجلات
+-------------------------------------
+- التشفير والأمان: تُشفّر جميع البيانات الشخصية والمالية أثناء النقل (TLS 1.3) وعند التخزين (AES-256).
+- عدم بيع البيانات: لا يبيع بنك فين نوفا بيانات العملاء لأي أطراف ثالثة، ولا يشاركها إلا مع شبكات الدفع المعتمدة أو مكاتب الائتمان (عند التعثر لأكثر من 30 يوماً) أو الجهات الرقابية وفق القانون.
+- مدة الاحتفاظ: امتثالاً لقواعد FCMA القانونية، يحتفظ البنك بسجلات هوية العميل ومعاملاته لمدة 7 سنوات بعد إغلاق الحساب.
+
+6. القوة القاهرة وقابلية الفصل
+-------------------------------
+لا يتحمل بنك فين نوفا المسؤولية عن انقطاع الخدمة الناتج عن ظروف خارجة عن إرادته المعقولة (كالكوارث الطبيعية أو انقطاع الاتصالات أو القرارات التنظيمية). وإذا تبيّن بطلان أي بند من هذه الشروط، تظل باقي البنود سارية المفعول بالكامل.
+================================================================================

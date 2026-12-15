@@ -1,0 +1,165 @@
+================================================================================
+FINNOVA BANK - KNOWLEDGE BASE DOCUMENT
+================================================================================
+Document ID    : FNV-KB-009
+Title          : Customer Frequently Asked Questions (FAQs)
+Version        : v2.4
+Effective Date : 2026-01-15
+Last Reviewed  : 2026-10-01
+Category       : Customer Support & FAQs
+Language       : Bilingual (English / Arabic) - 24 Q&As
+Currency       : Nova Dinar (NVD) [Fictional]
+Disclaimer     : All figures, products, and answers are fictional.
+================================================================================
+
+[ENGLISH SECTION - 24 FREQUENTLY ASKED QUESTIONS]
+
+Q01: What currency does FinNova Bank use for its accounts and loans?
+A01: All domestic accounts, deposits, loans, and credit cards at FinNova Bank are denominated in Nova Dinar (NVD) [Fictional Currency].
+
+Q02: Where is FinNova Bank's flagship branch located, and is it open on Saturdays?
+A02: The Main Flagship Branch is located at FinNova Tower, 45 Al-Horreya Avenue, New Meridian District, Metropolis. Unlike standard branches (open Sunday–Thursday, 08:30 AM–04:00 PM), the Flagship Branch is also open on Saturdays from 10:00 AM to 02:00 PM.
+
+Q03: What is the minimum deposit required to open a Youth & Student Account, and is there a monthly fee?
+A03: You can open a Youth & Student Account with just 100 NVD. There is no minimum monthly balance requirement and zero monthly maintenance fee.
+
+Q04: What happens to my Youth & Student Account when I turn 26?
+A04: On your 26th birthday, the account automatically converts into an Everyday Current Account after 30 days' prior written notice.
+
+Q05: How many free withdrawals do I get each month with the Smart Saver Account?
+A05: You receive 4 free debit withdrawals per calendar month. Starting from the 5th withdrawal in the same month, an excess withdrawal fee of 10 NVD per transaction applies.
+
+Q06: How is interest calculated and paid on the Smart Saver Account?
+A06: Interest is calculated daily on your end-of-day closing balance using progressive tiers (0.00% below 2,000 NVD; 3.50% on 2,000–19,999.99 NVD; 4.50% on 20,000–99,999.99 NVD; 5.50% on 100,000+ NVD) divided by 365, and credited monthly on the 1st business day of the next month.
+
+Q07: Can I open a Horizon Premium Account without depositing 50,000 NVD upfront?
+A07: Yes. The 50,000 NVD opening deposit and average balance requirement are waived if you transfer a monthly salary of at least 12,000 NVD to FinNova Bank.
+
+Q08: What is the penalty if I break a 12-Month Fixed Term Certificate early?
+A08: Early redemption is allowed after the first 30 days, but accrued interest is recalculated at 50% of your contracted fixed rate (3.05% p.a. instead of 6.10% p.a.) for the actual days held.
+
+Q09: How much does a domestic interbank transfer cost via the FinNova Mobile App?
+A09: Standard Everyday Current and Smart Saver customers pay 5 NVD per transfer. Youth & Student customers pay 2.50 NVD (50% off), and Horizon Premium customers pay 0 NVD (free).
+
+Q10: Are outgoing international SWIFT transfers free for Horizon Premium holders?
+A10: Horizon Premium customers get 2 free outgoing SWIFT transfers per month (the 0.25% bank commission is waived), though the 25 NVD correspondent bank fee still applies if the OUR option is selected.
+
+Q11: What is the fee for using another local bank's ATM?
+A11: Domestic other-bank ATM withdrawals cost 5 NVD per transaction. However, Horizon Premium customers receive their first 2 other-bank ATM withdrawals free each month.
+
+Q12: What is the minimum salary and age required for a FinNova Personal Loan?
+A12: Applicants must be aged 21–60 (max 65 at loan maturity), earn at least 3,000 NVD/month, have 6 months of employment stability, and keep their total Debt-to-Income (DTI) ratio at or below 45%.
+
+Q13: How much is the processing fee and early settlement fee on a Personal Loan?
+A13: The processing fee is 1.00% of the loan amount (minimum 150 NVD, maximum 1,500 NVD), and early settlement incurs a 2.00% fee on the remaining principal.
+
+Q14: What is the maximum Loan-to-Value (LTV) and tenure for a FinNova Home Mortgage?
+A14: FinNova Mortgages cover up to 80% of the appraised property value (requiring a 20% down payment) for tenures of 5 to 25 years, up to 2,500,000 NVD.
+
+Q15: What happens if my loan installment is 10 days late?
+A15: After the 5-calendar-day grace period, a late penalty of 2.00% per month on the overdue installment is prorated daily (5 chargeable days in this case). If it exceeds 15 days overdue, an additional 35 NVD administrative fee applies.
+
+Q16: Which FinNova credit card waives its annual fee for Horizon Premium customers?
+A16: The FinNova Platinum Elite Card (regularly 600 NVD/year) is completely free of annual fees for active Horizon Premium Account holders.
+
+Q17: How long is the interest-free grace period on credit card purchases and cash advances?
+A17: Retail purchases enjoy up to 45 days interest-free if the full statement balance is paid on time. Cash advances have zero grace period and accrue interest from day one, plus a 3.00% fee (minimum 25 NVD).
+
+Q18: Why is my online-opened account capped at 25,000 NVD monthly deposits?
+A18: Accounts opened 100% digitally without visiting a branch have a temporary 25,000 NVD monthly deposit cap under FCMA KYC rules until you complete Video-KYC or show original ID documents in a branch.
+
+Q19: When do I need to submit a Source of Funds declaration?
+A19: Any single or cumulative daily cash deposit of 20,000 NVD or more at a branch or smart ATM requires a Source of Funds declaration.
+
+Q20: What is the cut-off time for same-day domestic interbank transfers?
+A20: Transfers submitted before 03:30 PM (Sunday–Thursday) settle the same business day; those submitted later settle on the next business day.
+
+Q21: How quickly should I report an unauthorized card transaction?
+A21: Report unauthorized transactions within 48 hours of discovery (and within 30 days of the statement date) by calling +000-800-911-3466 or emailing disputes@finnovabank.example.
+
+Q22: How many failed login attempts lock my FinNova Mobile App?
+A22: Five (5) consecutive failed password or PIN attempts lock digital access for 30 minutes.
+
+Q23: Why can I only send 5,000 NVD to a new beneficiary I just added?
+A23: For security, the first transfer to any newly added external beneficiary is capped at 5,000 NVD for the first 24 hours (cooling-off period).
+
+Q24: Is there a fee to close my account or reactivate a dormant account?
+A24: Reactivating a dormant account (inactive for 12+ months) is free (0 NVD). Closing an account is free after 6 months, but closing within the first 6 months incurs a 50 NVD early closure fee.
+
+
+================================================================================
+[القسم العربي - ARABIC SECTION - 24 سؤالاً وجواباً]
+================================================================================
+
+س01: ما هي العملة المعتمدة في حسابات وقروض بنك فين نوفا؟
+ج01: جميع الحسابات المحلية والودائع والقروض والبطاقات الائتمانية في بنك فين نوفا مقوّمة بعملة دينار نوفا (NVD) [عملة افتراضية].
+
+س02: أين يقع الفرع الرئيسي لبنك فين نوفا، وهل يعمل يوم السبت؟
+ج02: يقع الفرع الرئيسي في برج فين نوفا، 45 شارع الحرية، حي ميريديان الجديد، متروبوليس. وعلى عكس الفروع الأخرى (التي تعمل من الأحد إلى الخميس، 08:30 صباحاً–04:00 عصراً)، يفتح الفرع الرئيسي أبوابه يوم السبت أيضاً من 10:00 صباحاً حتى 02:00 ظهراً.
+
+س03: ما الحد الأدنى لفتح حساب الشباب والطلاب، وهل توجد رسوم شهرية عليه؟
+ج03: يمكنك فتح حساب الشباب والطلاب بإيداع أولي قدره 100 دينار نوفا فقط، ولا يشترط أي متوسط رصيد شهري كما أنه معفى تماماً من رسوم الصيانة الشهرية (0 دينار نوفا).
+
+س04: ماذا يحدث لحساب الشباب والطلاب عندما أبلغ سن 26 عاماً؟
+ج04: عند بلوغك سن 26 عاماً، يتحول الحساب تلقائياً إلى الحساب الجاري اليومي بعد إشعارك كتابياً قبل التحويل بـ 30 يوماً.
+
+س05: كم عدد عمليات السحب المجانية المتاحة شهرياً في حساب التوفير الذكي؟
+ج05: يمنحك الحساب 4 عمليات سحب مجانية في الشهر الميلادي. وبدءاً من عملية السحب الخامسة في نفس الشهر، تُفرض رسوم قدرها 10 دينار نوفا على كل عملية.
+
+س06: كيف تُحتسب الفائدة وتُصرف في حساب التوفير الذكي؟
+ج06: تُحتسب الفائدة يومياً على رصيد الإغلاق اليومي وفق شرائح تصاعدية (0.00% دون 2,000؛ 3.50% من 2,000 إلى 19,999.99؛ 4.50% من 20,000 إلى 99,999.99؛ 5.50% من 100,000 فأكثر) مقسومة على 365، وتُودع شهرياً في أول يوم عمل من الشهر التالي.
+
+س07: هل يمكنني فتح حساب هورايزون المميز دون إيداع 50,000 دينار نوفا مقدماً؟
+ج07: نعم، يُعفى العميل من شرط إيداع أو إبقاء رصيد 50,000 دينار نوفا في حال تحويل راتب شهري لا يقل عن 12,000 دينار نوفا إلى بنك فين نوفا.
+
+س08: ما هي غرامة كسر شهادة الإيداع لأجل لمدة 12 شهراً قبل موعد استحقاقها؟
+ج08: يُسمح بالكسر المبكر بعد مرور أول 30 يوماً، ولكن يُعاد احتساب الفائدة بنسبة 50% من السعر المتعاقد عليه (أي 3.05% بدلاً من 6.10% سنوياً) عن عدد الأيام الفعلية فقط.
+
+س09: كم تبلغ رسوم التحويل المحلي لبنك آخر عبر تطبيق فين نوفا؟
+ج09: يدفع عملاء الجاري اليومي والتوفير الذكي 5 دينار نوفا لكل تحويل، بينما يدفع عملاء الشباب والطلاب 2.50 دينار نوفا (خصم 50%)، وعملاء هورايزون المميز 0 دينار نوفا (مجاناً).
+
+س10: هل التحويلات الدولية الصادرة (SWIFT) مجانية لعملاء هورايزون المميز؟
+ج10: يحصل عملاء هورايزون المميز على تحويلين دوليين مجانيين شهرياً (إعفاء من عمولة البنك 0.25%)، مع بقاء رسوم البنك المراسل البالغة 25 دينار نوفا سارية إذا اختار المرسل خيار OUR.
+
+س11: ما هي رسوم السحب من جهاز صراف آلي تابع لبنك محلي آخر؟
+ج11: تبلغ الرسوم 5 دينار نوفا لكل عملية سحب من صراف بنك محلي آخر، بينما يتمتع عملاء هورايزون المميز بأول عمليتي سحب مجانيتين شهرياً.
+
+س12: ما الحد الأدنى للراتب والعمر المطلوبين للحصول على قرض شخصي؟
+ج12: يجب أن يكون عمر المتقدم بين 21 و60 عاماً (بحد أقصى 65 عند انتهاء القرض)، وبراتب شهري لا يقل عن 3,000 دينار نوفا، مع خدمة 6 أشهر لدى جهة العمل الحالية، وألا تتجاوز نسبة الاستقطاع (DTI) 45%.
+
+س13: كم تبلغ رسوم المعالجة ورسوم السداد المبكر للقرض الشخصي؟
+ج13: تبلغ رسوم المعالجة 1.00% من مبلغ القرض (أدنى 150 وأقصى 1,500 دينار نوفا)، وتبلغ رسوم السداد المبكر 2.00% من أصل القرض المتبقي.
+
+س14: ما الحد الأقصى لنسبة التمويل إلى القيمة (LTV) ومدة القرض العقاري؟
+ج14: يمول البنك حتى 80% من القيمة التقديرية للعقار (بشرط دفعة أولى 20%) لمدة تتراوح بين 5 و25 سنة، وبمبلغ يصل إلى 2,500,000 دينار نوفا.
+
+س15: ماذا يحدث إذا تأخر سداد قسط القرض لمدة 10 أيام؟
+ج15: بعد انتهاء فترة السماح البالغة 5 أيام تقويمية، تُحتسب غرامة تأخير بمعدل 2.00% شهرياً على القسط المتأخر بشكل يومي تناسبي (عن 5 أيام في هذه الحالة). وإذا تجاوز التأخير 15 يوماً تُضاف رسوم إدارية قدرها 35 دينار نوفا.
+
+س16: أي بطاقة ائتمانية تُعفى من رسومها السنوية لعملاء هورايزون المميز؟
+ج16: تُعفى البطاقة البلاتينية النخبة (التي تبلغ رسومها السنوية عادةً 600 دينار نوفا) بالكامل من الرسوم السنوية لأصحاب حساب هورايزون المميز النشطين.
+
+س17: ما مدة فترة السماح بدون فوائد على مشتريات البطاقة الائتمانية والسحب النقدي؟
+ج17: تصل فترة السماح على المشتريات إلى 45 يوماً عند سداد كامل الرصيد في الموعد. أما السحب النقدي فليس له فترة سماح وتُحتسب فائدته من اليوم الأول مع رسوم 3.00% (بحد أدنى 25 دينار نوفا).
+
+س18: لماذا يخضع حسابي المفتوح إلكترونياً لسقف إيداع شهري قدره 25,000 دينار نوفا؟
+ج18: تخضع الحسابات المفتوحة رقمياً بالكامل دون زيارة الفرع لسقف إيداع شهري مؤقت قدره 25,000 دينار نوفا وفق ضوابط KYC الخاصة بـ FCMA، حتى يتم استكمال التحقق المرئي (Video-KYC) أو فحص الهوية الأصلية في الفرع.
+
+س19: متى يتعين عليّ تقديم إقرار مصدر الأموال عند الإيداع؟
+ج19: يُطلب إقرار مصدر الأموال عند إجراء أي إيداع نقدي منفرد أو تراكمي يومي بقيمة 20,000 دينار نوفا فأكثر في الفرع أو الصراف الذكي.
+
+س20: ما هو موعد القطع للتحويلات المحلية في نفس اليوم؟
+ج20: التحويلات المرسلة قبل الساعة 03:30 عصراً من الأحد إلى الخميس تُسوّى في نفس يوم العمل، وما بعدها يُرحّل ليوم العمل التالي.
+
+س21: خلال كم من الوقت يجب الإبلاغ عن عملية بطاقة غير مصرح بها؟
+ج21: يجب الإبلاغ خلال 48 ساعة من اكتشاف العملية وبحد أقصى 30 يوماً من تاريخ كشف الحساب عبر الرقم 3466-911-800-000+ أو البريد disputes@finnovabank.example.
+
+س22: كم عدد محاولات الدخول الخاطئة التي تؤدي لقفل التطبيق؟
+ج22: يؤدي إدخال كلمة المرور أو الرقم السري خطأً 5 مرات متتالية إلى تعليق الدخول الرقمي لمدة 30 دقيقة.
+
+س23: لماذا لا أستطيع تحويل أكثر من 5,000 دينار نوفا لمستفيد جديد أضفته للتو؟
+ج23: لأسباب أمنية، يخضع التحويل الأول لأي مستفيد خارجي جديد لسقف أقصى قدره 5,000 دينار نوفا خلال أول 24 ساعة من إضافته.
+
+س24: هل توجد رسوم لإغلاق الحساب أو إعادة تفعيل الحساب الراكد؟
+ج24: إعادة تفعيل الحساب الراكد (بعد 12 شهراً من عدم النشاط) مجانية (0 دينار نوفا). وإغلاق الحساب مجاني بعد 6 أشهر، بينما يُفرض رسم إغلاق مبكر قدره 50 دينار نوفا إذا أُغلق خلال أول 6 أشهر.
+================================================================================

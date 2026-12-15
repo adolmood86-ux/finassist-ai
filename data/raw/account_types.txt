@@ -1,0 +1,143 @@
+================================================================================
+FINNOVA BANK - KNOWLEDGE BASE DOCUMENT
+================================================================================
+Document ID    : FNV-KB-002
+Title          : Retail Account Types, Eligibility, Limits & Benefits
+Version        : v2.4
+Effective Date : 2026-01-15
+Last Reviewed  : 2026-10-01
+Category       : Deposit Products
+Language       : Bilingual (English / Arabic)
+Currency       : Nova Dinar (NVD) [Fictional]
+Disclaimer     : All figures, limits, and product terms are fictional.
+================================================================================
+
+[ENGLISH SECTION]
+
+1. SUMMARY COMPARISON OF RETAIL ACCOUNTS
+----------------------------------------
+FinNova Bank offers four primary retail deposit accounts denominated in Nova Dinar (NVD) [Fictional Currency]. All monthly maintenance fees, transfer fees, and interest tiers referenced below align with FNV-KB-003 (Interest Rates) and FNV-KB-004 (Fees & Charges).
+
++----------------------+-------------+-------------+--------------+--------------+
+| Feature              | Everyday    | Smart       | Youth &      | Horizon      |
+|                      | Current     | Saver       | Student      | Premium      |
++----------------------+-------------+-------------+--------------+--------------+
+| Min Age              | 18 years    | 18 years    | 16–25 years  | 21 years     |
+| Min Opening Deposit  | 500 NVD     | 1,000 NVD   | 100 NVD      | 50,000 NVD*  |
+| Min Monthly Avg Bal  | 1,000 NVD   | 2,000 NVD   | 0 NVD        | 50,000 NVD*  |
+| Below-Min Fee / Mo   | 15 NVD      | 20 NVD      | 0 NVD        | 75 NVD       |
+| Interest Bearing     | No (0.00%)  | Yes (Tiered)| Yes (Fixed)  | Yes (4.00%)  |
+| Daily ATM Limit      | 5,000 NVD   | 5,000 NVD   | 2,000 NVD    | 15,000 NVD   |
+| Daily POS/Online Lim | 15,000 NVD  | 10,000 NVD  | 4,000 NVD    | 50,000 NVD   |
+| Checkbook Eligible   | Yes         | No          | No           | Yes          |
++----------------------+-------------+-------------+--------------+--------------+
+* Horizon Premium opening and balance requirements are waived if the customer maintains a monthly salary transfer of at least 12,000 NVD.
+
+2. DETAILED ACCOUNT SPECIFICATIONS
+----------------------------------
+
+A. FinNova Everyday Current Account
+- Purpose: Designed for daily expenses, salary credits, utility payments, and check issuance.
+- Eligibility: Residents aged 18 or older with a valid National ID or Passport, proof of address, and either a minimum monthly income of 1,500 NVD or an initial deposit of 500 NVD.
+- Minimum Balance & Fees: Must maintain a monthly average balance of 1,000 NVD to avoid the 15 NVD monthly maintenance fee.
+- Interest Rate: 0.00% p.a. (non-interest-bearing).
+- Benefits: Complimentary FinNova Classic Debit Card; 1 free checkbook (25 leaves) per calendar year.
+- Limitations: No interest earned; domestic interbank app transfers incur the standard 5 NVD fee.
+
+B. FinNova Smart Saver Account
+- Purpose: Dedicated personal savings account with progressive tiered variable interest.
+- Eligibility: Residents aged 18 or older with valid KYC documentation.
+- Minimum Deposit & Balance: Minimum opening deposit is 1,000 NVD. A minimum monthly average balance of 2,000 NVD is required both to earn interest and to avoid the 20 NVD monthly below-minimum fee.
+- Interest Rate: Variable tiered rates up to 5.50% p.a. (refer to FNV-KB-003 for exact tiers).
+- Limitations: Maximum of 4 free debit withdrawals per calendar month (branch or ATM). Starting from the 5th withdrawal in a month, an excess withdrawal fee of 10 NVD per transaction applies. Checkbooks are not issued for this account.
+
+C. FinNova Youth & Student Account
+- Purpose: Tailored for university students and young adults building financial independence.
+- Eligibility: Individuals aged 16 to 25 with a valid Student ID or University Enrollment Letter. Applicants aged 16–17 require a parent or legal guardian co-signature.
+- Minimum Deposit & Balance: Minimum opening deposit is 100 NVD. Minimum monthly average balance is 0 NVD (zero monthly maintenance fees).
+- Interest Rate: Fixed promotional rate of 3.25% p.a. on balances up to 25,000 NVD, and 1.50% p.a. on any balance portion exceeding 25,000 NVD.
+- Benefits: Free FinNova Student Debit Card; 50% discount on domestic interbank transfers via App/Web (2.50 NVD instead of 5 NVD).
+- Limitations: Lower daily limits (2,000 NVD ATM; 4,000 NVD POS/online). Account automatically converts to an Everyday Current Account on the holder's 26th birthday, with 30 days' prior written notice.
+
+D. FinNova Horizon Premium Account
+- Purpose: Priority banking package for high-balance clients and senior professionals.
+- Eligibility: Residents aged 21 or older who either deposit at least 50,000 NVD at opening OR route a monthly salary of at least 12,000 NVD to FinNova Bank.
+- Minimum Balance & Fees: Requires a 50,000 NVD monthly average balance (or active >= 12,000 NVD monthly salary transfer); otherwise a 75 NVD monthly fee applies.
+- Interest Rate: Variable 4.00% p.a. on the entire balance provided the balance is at least 50,000 NVD (0.00% if balance falls below 50,000 NVD).
+- Benefits:
+  1. Dedicated Relationship Manager and priority branch queuing.
+  2. Unlimited free domestic interbank transfers (App/Web).
+  3. Two (2) free outgoing international SWIFT transfers per month (bank commission waived; correspondent fees may still apply if OUR is chosen).
+  4. Annual fee waiver (600 NVD value) on the FinNova Platinum Elite Credit Card (see FNV-KB-006).
+  5. First 2 domestic other-bank ATM withdrawals per month are free.
+
+
+================================================================================
+[القسم العربي - ARABIC SECTION]
+================================================================================
+معرّف المستند   : FNV-KB-002
+العنوان        : أنواع حسابات الأفراد، شروط الأهلية، الحدود والمزايا
+الإصدار        : v2.4
+تاريخ السريان  : 2026-01-15
+آخر مراجعة     : 2026-10-01
+التصنيف        : منتجات الإيداع
+العملة         : دينار نوفا (NVD) [عملة افتراضية]
+إخلاء مسؤولية  : جميع الأرقام والحدود وشروط المنتجات المذكورة افتراضية.
+
+1. جدول مقارنة حسابات الأفراد
+-----------------------------
+يقدم بنك فين نوفا أربعة حسابات إيداع رئيسية للأفراد مقوّمة بعملة دينار نوفا (NVD) [عملة افتراضية]، وتتوافق جميع الرسوم وحدود الفائدة مع مستند FNV-KB-003 (أسعار الفائدة) ومستند FNV-KB-004 (الرسوم والعمولات).
+
++--------------------+------------+------------+--------------+----------------+
+| الميزة             | الجاري     | التوفير    | الشباب       | هورايزون       |
+|                    | اليومي     | الذكي      | والطلاب      | المميز         |
++--------------------+------------+------------+--------------+----------------+
+| الحد الأدنى للعمر  | 18 سنة     | 18 سنة     | 16–25 سنة    | 21 سنة         |
+| الحد الأدنى للفتح  | 500 NVD    | 1,000 NVD  | 100 NVD      | 50,000 NVD*    |
+| متوسط الرصيد الأدنى| 1,000 NVD  | 2,000 NVD  | 0 NVD        | 50,000 NVD*    |
+| رسوم انخفاض الرصيد | 15 NVD     | 20 NVD     | 0 NVD        | 75 NVD         |
+| العائد / الفائدة   | لا (0.00%) | نعم (شرائح)| نعم (ثابت)   | نعم (4.00%)    |
+| حد السحب اليومي ATM| 5,000 NVD  | 5,000 NVD  | 2,000 NVD    | 15,000 NVD     |
+| حد المشتريات اليومي| 15,000 NVD | 10,000 NVD | 4,000 NVD    | 50,000 NVD     |
+| دفتر شيكات         | متاح       | غير متاح   | غير متاح     | متاح           |
++--------------------+------------+------------+--------------+----------------+
+* يُعفى عميل حساب هورايزون المميز من شرط إيداع أو إبقاء رصيد 50,000 دينار نوفا في حال تحويل راتب شهري لا يقل عن 12,000 دينار نوفا.
+
+2. المواصفات التفصيلية للحسابات
+-------------------------------
+
+أ. الحساب الجاري اليومي (Everyday Current Account)
+- الغرض: مخصص للمعاملات اليومية، تحويل الرواتب، سداد الفواتير، وإصدار الشيكات.
+- شروط الأهلية: للمقيمين بعمر 18 عاماً فأكثر مع هوية وطنية أو جواز سفر سارٍ، وإثبات عنوان، ودخل شهري لا يقل عن 1,500 دينار نوفا (أو إيداع أولي قدره 500 دينار نوفا).
+- الرصيد الأدنى والرسوم: يجب الحفاظ على متوسط رصيد شهري قدره 1,000 دينار نوفا لتجنب رسوم الصيانة الشهرية البالغة 15 دينار نوفا.
+- سعر الفائدة: 0.00% سنوياً (لا يدرّ فوائد).
+- المزايا: بطاقة خصم مباشر كلاسيكية مجانية، ودفتر شيكات واحد مجاني (25 ورقة) سنوياً.
+- القيود: لا يمنح عائداً، وتخضع التحويلات المحلية عبر التطبيق لرسوم 5 دينار نوفا.
+
+ب. حساب التوفير الذكي (Smart Saver Account)
+- الغرض: حساب ادخار شخصي يمنح فائدة متغيرة تصاعدية وفق شرائح الرصيد.
+- شروط الأهلية: للمقيمين بعمر 18 عاماً فأكثر مع استيفاء متطلبات اعرف عميلك (KYC).
+- الحد الأدنى للرصيد: الحد الأدنى لفتح الحساب 1,000 دينار نوفا. كما يُشترط الحفاظ على متوسط رصيد شهري قدره 2,000 دينار نوفا لاستحقاق الفائدة وتفادي رسوم انخفاض الرصيد البالغة 20 دينار نوفا شهرياً.
+- سعر الفائدة: أسعار متغيرة تصاعدية تصل إلى 5.50% سنوياً (راجع FNV-KB-003 لتفاصيل الشرائح).
+- القيود: يُسمح بحد أقصى 4 عمليات سحب مجانية شهرياً (من الفرع أو الصراف الآلي)، وتُفرض رسوم قدرها 10 دينار نوفا على كل عملية سحب إضافية بدءاً من السحب الخامس في الشهر. لا يصدر لهذا الحساب دفتر شيكات.
+
+ج. حساب الشباب والطلاب (Youth & Student Account)
+- الغرض: موجه لطلاب الجامعات والشباب لدعم استقلالهم المالي.
+- شروط الأهلية: للأفراد من عمر 16 إلى 25 عاماً مع بطاقة طالب سارية أو خطاب قيد جامعي (يتطلب القاصرون بعمر 16–17 عاماً توقيع ولي الأمر أو الوصي القانوني).
+- الحد الأدنى للرصيد: 100 دينار نوفا لفتح الحساب، و0 دينار نوفا كمتوسط رصيد شهري (معفى تماماً من رسوم الصيانة الشهرية).
+- سعر الفائدة: فائدة ثابتة تشجيعية بنسبة 3.25% سنوياً على الأرصدة حتى 25,000 دينار نوفا، و1.50% سنوياً على أي مبلغ يتجاوز 25,000 دينار نوفا.
+- المزايا: بطاقة خصم مباشر مجانية للطلاب، وخصم 50% على التحويلات المحلية بين البنوك عبر التطبيق أو الموقع (2.50 دينار نوفا بدلاً من 5 دينار نوفا).
+- القيود: حدود يومية مخفضة (2,000 دينار نوفا للسحب الآلي و4,000 دينار نوفا للمشتريات). يتحول الحساب تلقائياً إلى الحساب الجاري اليومي عند بلوغ العميل سن 26 عاماً بعد إشعاره مسبقاً بـ 30 يوماً.
+
+د. حساب هورايزون المميز (Horizon Premium Account)
+- الغرض: باقة مصرفية حصرية لأصحاب الأرصدة المرتفعة وكبار العملاء.
+- شروط الأهلية: للمقيمين بعمر 21 عاماً فأكثر، مع إيداع أولي لا يقل عن 50,000 دينار نوفا أو تحويل راتب شهري لا يقل عن 12,000 دينار نوفا.
+- الرصيد الأدنى والرسوم: الحفاظ على متوسط رصيد شهري 50,000 دينار نوفا (أو تحويل راتب >= 12,000 دينار نوفا)، وإلا تُفرض رسوم شهرية قدرها 75 دينار نوفا.
+- سعر الفائدة: فائدة متغيرة بنسبة 4.00% سنوياً على كامل الرصيد بشرط ألا يقل عن 50,000 دينار نوفا (0.00% إذا انخفض الرصيد عن 50,000 دينار نوفا).
+- المزايا:
+  1. مدير علاقات مخصص وأولوية في الفروع.
+  2. تحويلات محلية غير محدودة ومجانية عبر التطبيق والموقع.
+  3. تحويلان دوليان (SWIFT) مجانيان شهرياً (إعفاء من عمولة البنك، مع تطبيق رسوم البنك المراسل في حال اختيار خيار OUR).
+  4. إعفاء كامل من الرسوم السنوية لبطاقة فين نوفا البلاتينية النخبة الائتمانية (بقيمة 600 دينار نوفا؛ راجع FNV-KB-006).
+  5. أول عمليتي سحب شهرياً من صرافات البنوك المحلية الأخرى مجاناً.
+================================================================================
