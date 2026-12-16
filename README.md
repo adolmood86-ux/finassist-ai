@@ -41,27 +41,6 @@ All data, fees, and products are fictional and created for educational/portfolio
 - `streamlit`
 - No API keys, no cloud inference. Fully offline after first model download.
 
-## Project Structure
-
-├── app/
-│ ├── streamlit_app.py
-│ └── styles.py
-├── data/
-│ ├── raw/ # 10 bilingual KB files
-│ ├── processed/ # generated chunks + FAISS + BM25 stores
-│ └── eval/
-├── models/ # downloaded locally (gitignored)
-├── scripts/ # download, index, test scripts
-└── src/
-├── config.py
-├── ingestion/loader.py
-├── processing/{cleaner,chunker}.py
-├── indexing/{embeddings,faiss_index}.py
-├── retrieval/{bm25_retriever,hybrid_retriever,reranker}.py
-├── generation/{router,context_builder,prompt_builder,llm,generator}.py
-└── memory/conversation.py
-
-
 ## Setup
 
 1. Create and activate a virtual environment:
