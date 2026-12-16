@@ -73,8 +73,8 @@ EMBEDDING_DIM = 384  # multilingual-e5-small output dimension
 DEFAULT_TOP_K = 5
 
 # ---------- Retrieval parameters (used by router) ----------
-RETRIEVAL_TOP_K = 3
-RETRIEVAL_CANDIDATE_K = 6
+RETRIEVAL_TOP_K = 4
+RETRIEVAL_CANDIDATE_K = 10
 RETRIEVAL_TOP_K_COMPARISON = 5
 RETRIEVAL_CANDIDATE_K_COMPARISON = 12
 MIN_RERANK_SCORE = 0.0  # drop candidates with negative cross-encoder score

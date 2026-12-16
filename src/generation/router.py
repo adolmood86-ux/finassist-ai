@@ -3,33 +3,25 @@ router.py
 ---------
 Rule-based query router for FinAssist AI.
 
-Responsibilities:
-  - Detect query language (en / ar / mixed).
-  - Classify query intent into a small set of categories.
-  - Return retrieval settings tailored to that intent.
-
-Design notes:
-  - Pure heuristics (regex + token counts) so classification is fast,
-    deterministic, and free (no LLM call).
-  - Categories are intentionally coarse; the goal is to shape retrieval
-    and prompt behaviour, not to replace the LLM.
+Now history-aware:
+  - Follow-up queries (short or containing coreference cues) are never
+    classified as out_of_scope when conversation history exists.
+  - Expanded English/Arabic domain keyword coverage.
 """
 from __future__ import annotations
 
 import re
 from dataclasses import asdict, dataclass
-from typing import Dict
+from typing import Dict, List, Optional
 
 import config
 
 
-# ---------- Language detection ----------
 _AR_RANGE = re.compile(r"[\u0600-\u06FF]")
 _LATIN_RANGE = re.compile(r"[A-Za-z]")
 
 
 def detect_language(text: str) -> str:
-    """Return 'en', 'ar', or 'mixed' based on character composition."""
     ar_chars = len(_AR_RANGE.findall(text))
     en_chars = len(_LATIN_RANGE.findall(text))
     total = ar_chars + en_chars
@@ -43,7 +35,6 @@ def detect_language(text: str) -> str:
     return "mixed"
 
 
-# ---------- Intent patterns ----------
 _GREETING_PATTERNS = [
     r"^\s*(hi|hello|hey|greetings|good\s+(morning|evening|afternoon))\b",
     r"^\s*(مرحبا|أهلا|اهلا|السلام عليكم|صباح الخير|مساء الخير)\b",
@@ -64,15 +55,37 @@ _OUT_OF_SCOPE_PATTERNS = [
     r"(الطقس|البورصة|وصفة|كورة|فيلم|أغنية|قصيدة|نكتة|ترجم)",
 ]
 
-# Domain keywords: if none are present, boost the chance of out_of_scope
+# Coreference / follow-up cues (signals that the query refers to earlier context)
+_FOLLOWUP_CUES = [
+    r"\b(it|its|they|them|this|that|these|those|same|one|ones|on\s+it|for\s+it|of\s+it|with\s+it)\b",
+    r"(عليها|عليه|فيه|فيها|لها|له|به|بها|منه|منها|ذلك|تلك|هذه|هذا|نفسها|نفسه|إعفاؤها|اعفاؤها)",
+]
+
+# Expanded bilingual domain keywords
 _DOMAIN_KEYWORDS = [
-    "account", "bank", "loan", "mortgage", "card", "deposit", "withdraw",
-    "transfer", "fee", "interest", "rate", "limit", "kyc", "atm", "swift",
-    "savings", "current", "premium", "youth", "student", "statement", "pin",
-    "otp", "beneficiary", "dormant", "closure", "penalty", "apr", "ltv", "dti",
-    "حساب", "بنك", "قرض", "تمويل", "بطاقة", "إيداع", "سحب", "تحويل", "رسوم",
-    "فائدة", "حد", "صراف", "توفير", "جاري", "مميز", "شباب", "طلاب", "كشف",
-    "قرض", "عقاري", "غرامة", "رصيد",
+    # English
+    "account", "accounts", "bank", "loan", "loans", "mortgage", "mortgages",
+    "card", "cards", "credit", "debit", "deposit", "deposits", "withdraw",
+    "withdrawal", "withdrawals", "transfer", "transfers", "fee", "fees",
+    "waive", "waiver", "waived", "foreign", "transaction", "transactions",
+    "interest", "rate", "rates", "limit", "limits", "kyc", "atm", "swift",
+    "savings", "current", "premium", "youth", "student", "statement",
+    "pin", "otp", "beneficiary", "dormant", "closure", "penalty", "apr",
+    "ltv", "dti", "annual", "monthly", "daily", "holder", "holders",
+    "customer", "customers", "client", "clients", "tier", "tiers",
+    "eligibility", "eligible", "salary", "balance", "grace", "period",
+    "settlement", "early", "processing", "cash", "advance", "advances",
+    "reward", "rewards", "cashback", "eligibility",
+    # Arabic
+    "حساب", "حسابات", "بنك", "قرض", "قروض", "تمويل", "تمويلات", "بطاقة",
+    "بطاقات", "ائتمان", "ائتمانية", "خصم", "إيداع", "ايداع", "سحب",
+    "تحويل", "تحويلات", "رسوم", "رسوم", "فائدة", "فوائد", "حد", "حدود",
+    "صراف", "توفير", "جاري", "مميز", "شباب", "طلاب", "كشف", "عقاري",
+    "عقارية", "غرامة", "رصيد", "عميل", "عملاء", "فئة", "فئات", "إعفاء",
+    "اعفاء", "إعفاؤها", "اعفاؤها", "راتب", "رواتب", "سنوي", "سنوية",
+    "شهري", "شهرية", "معاملة", "معاملات", "دولي", "دولية", "محلي",
+    "محلية", "سداد", "مبكر", "معالجة", "سحب", "نقدي", "مكافآت",
+    "استرداد", "فترة", "سماح", "أهلية", "شروط", "متطلبات",
 ]
 
 
@@ -99,8 +112,8 @@ class QueryRouter:
         self._comparison_re = [re.compile(p, re.IGNORECASE) for p in _COMPARISON_PATTERNS]
         self._numeric_re = [re.compile(p, re.IGNORECASE) for p in _NUMERIC_PATTERNS]
         self._oos_re = [re.compile(p, re.IGNORECASE) for p in _OUT_OF_SCOPE_PATTERNS]
+        self._followup_re = [re.compile(p, re.IGNORECASE) for p in _FOLLOWUP_CUES]
 
-    # ---------- Helpers ----------
     @staticmethod
     def _has_any(patterns, text: str) -> bool:
         return any(p.search(text) for p in patterns)
@@ -110,8 +123,11 @@ class QueryRouter:
         low = text.lower()
         return any(k in low for k in _DOMAIN_KEYWORDS)
 
-    # ---------- Public API ----------
-    def route(self, query: str) -> RouteDecision:
+    def route(
+        self,
+        query: str,
+        history: Optional[List[Dict[str, str]]] = None,
+    ) -> RouteDecision:
         q = query.strip()
         lang = detect_language(q)
 
@@ -128,8 +144,14 @@ class QueryRouter:
                 reason="short greeting detected",
             )
 
-        # 2) Out of scope
-        if self._has_any(self._oos_re, q) or not self._has_domain_keyword(q):
+        # 2) Out of scope check (history-aware)
+        has_oos = self._has_any(self._oos_re, q)
+        has_domain = self._has_domain_keyword(q)
+        is_followup = bool(history) and (
+            self._has_any(self._followup_re, q) or len(q.split()) <= 8
+        )
+
+        if has_oos or (not has_domain and not is_followup):
             return RouteDecision(
                 language=lang,
                 intent="out_of_scope",
@@ -138,10 +160,10 @@ class QueryRouter:
                 multi_doc=False,
                 min_rerank_score=0.0,
                 needs_retrieval=False,
-                reason="no FinNova domain keyword detected",
+                reason="no FinNova domain keyword and not a follow-up",
             )
 
-        # 3) Comparison (needs wider retrieval, multi-doc)
+        # 3) Comparison
         if self._has_any(self._comparison_re, q):
             return RouteDecision(
                 language=lang,
@@ -154,7 +176,7 @@ class QueryRouter:
                 reason="comparison keywords detected",
             )
 
-        # 4) Numeric / factual (keep the default, slightly wider candidate pool)
+        # 4) Numeric / factual
         if self._has_any(self._numeric_re, q):
             return RouteDecision(
                 language=lang,
@@ -167,7 +189,7 @@ class QueryRouter:
                 reason="numeric/factual keywords detected",
             )
 
-        # 5) Default general question
+        # 5) Default general
         return RouteDecision(
             language=lang,
             intent="general",
@@ -176,5 +198,5 @@ class QueryRouter:
             multi_doc=False,
             min_rerank_score=config.MIN_RERANK_SCORE,
             needs_retrieval=True,
-            reason="domain keyword present, default settings",
+            reason="domain keyword or follow-up detected",
         )

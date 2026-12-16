@@ -105,35 +105,34 @@ def _esc(text: str) -> str:
     )
 
 
+_CIT_TAG_RE = re.compile(r"(\[S\d+\])")
+
+
 def render_message(
     text: str,
     role: Literal["user", "assistant"],
     citations: list | None = None,
     meta: str | None = None,
 ) -> None:
-    """Render one chat message bubble with auto RTL/LTR direction."""
     direction = detect_direction(text)
-    dir_class = "finassist-rtl" if direction == "rtl" else "finassist-ltr"
     role_class = "finassist-user" if role == "user" else "finassist-assistant"
 
     safe = _esc(text)
-    html = f'<div class="finassist-msg {role_class} {dir_class}">{safe}</div>'
-    st.markdown(html, unsafe_allow_html=True)
+    # Isolate inline citation tags so they don't break RTL punctuation order
+    safe = _CIT_TAG_RE.sub(r'<bdi dir="ltr">\1</bdi>', safe)
 
-    # Optional citations row (only for assistant messages)
+    html = (
+        f'<div class="finassist-msg {role_class}" dir="{direction}">'
+        f'{safe}</div>'
+    )
+    st.html(html)
+
     if role == "assistant" and citations:
         tags = "".join(
             f'<span class="finassist-source-tag">{_esc(c)}</span>'
             for c in citations
         )
-        st.markdown(
-            f'<div class="finassist-sources">Citations: {tags}</div>',
-            unsafe_allow_html=True,
-        )
+        st.html(f'<div class="finassist-sources" dir="ltr">Citations: {tags}</div>')
 
-    # Optional meta line (latency, tokens, etc.)
     if meta:
-        st.markdown(
-            f'<div class="finassist-meta">{_esc(meta)}</div>',
-            unsafe_allow_html=True,
-        )
+        st.html(f'<div class="finassist-meta" dir="ltr">{_esc(meta)}</div>')

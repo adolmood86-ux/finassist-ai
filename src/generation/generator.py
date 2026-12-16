@@ -3,15 +3,16 @@ generator.py
 ------------
 Orchestrates the full FinAssist RAG pipeline:
 
-    Router -> (optional Query Expansion from history)
+    Router -> (Entity-aware Query Expansion from history)
            -> Hybrid Retrieval -> Reranker -> ContextBuilder
            -> PromptBuilder -> LLM -> GenerationResult
 
-Split into three stages so both blocking and streaming consumers can use it:
-    prepare()   : routing + retrieval + rerank + context + prompt building
-    finalize()  : citation validation + result packaging
-    generate()  : prepare + blocking LLM chat + finalize
-    generate_stream() : prepare + streaming tokens + finalize
+Key improvements:
+  - History-aware routing (follow-ups are never out_of_scope if history exists).
+  - Entity-aware query expansion: extracts known product entities from
+    history instead of prepending whole previous turns.
+  - Language-filtered history passed to the LLM to avoid language mixing
+    and reduce prompt tokens.
 """
 from __future__ import annotations
 
@@ -37,6 +38,31 @@ _REFUSAL_PHRASES = (
     "couldn't find this information in finnova bank's documents",
     "لم أتمكن من العثور على هذه المعلومة في مستندات بنك",
 )
+
+# Coreference cues that require entity resolution from history
+_COREF_CUES_EN = re.compile(
+    r"\b(it|its|they|them|this|that|these|those|on\s+it|for\s+it|of\s+it|with\s+it)\b",
+    re.IGNORECASE,
+)
+_COREF_CUES_AR = re.compile(
+    r"(عليها|عليه|فيه|فيها|لها|له|به|بها|منه|منها|ذلك|تلك|هذه|هذا|نفسها|نفسه|إعفاؤها|اعفاؤها|فائدته|فائدتها)"
+)
+
+# Known FinNova entities (used to extract the subject of a follow-up)
+_ENTITIES = [
+    "Platinum Elite", "Gold Rewards", "FinNova Core",
+    "Smart Saver", "Horizon Premium", "Everyday Current",
+    "Youth & Student", "Youth and Student", "Youth Account",
+    "Personal Loan", "Home Loan", "Mortgage", "Fixed Term",
+    "SWIFT", "ATM", "KYC", "OTP", "PIN",
+    "البلاتينية النخبة", "الذهبية للمكافآت", "فين نوفا الأساسية",
+    "التوفير الذكي", "هورايزون المميز", "الجاري اليومي",
+    "الشباب والطلاب", "القرض الشخصي", "التمويل العقاري",
+    "شهادة الإيداع", "شهادات الإيداع", "سويفت", "صراف آلي",
+]
+
+_AR_CHARS = re.compile(r"[\u0600-\u06FF]")
+_LATIN_CHARS = re.compile(r"[A-Za-z]")
 
 
 @dataclass
@@ -110,20 +136,86 @@ class Generator:
         low = answer.lower()
         return any(p in low for p in _REFUSAL_PHRASES)
 
-    # ---------- Query expansion ----------
+    # ---------- Entity-aware Query Expansion ----------
     @staticmethod
-    def _expand_query(query: str, history: Optional[List[Dict[str, str]]]) -> str:
-        """If history exists, prepend the last user turn to resolve references."""
+    def _has_coreference(query: str) -> bool:
+        return bool(_COREF_CUES_EN.search(query) or _COREF_CUES_AR.search(query))
+
+    @staticmethod
+    def _find_entity_in_history(
+        history: Optional[List[Dict[str, str]]],
+    ) -> Optional[str]:
+        """Find the most recently mentioned known entity in user turns."""
         if not history:
+            return None
+        for m in reversed(history):
+            if m.get("role") != "user":
+                continue
+            text = (m.get("content") or "").strip()
+            if not text:
+                continue
+            for ent in _ENTITIES:
+                if ent.lower() in text.lower():
+                    return ent
+        return None
+
+    @classmethod
+    def _expand_query(
+        cls,
+        query: str,
+        history: Optional[List[Dict[str, str]]],
+    ) -> str:
+        """
+        Only expand when the query contains coreference cues.
+        Prefer prepending a known entity (e.g. 'Platinum Elite') found in
+        history; otherwise fall back to the last user turn (truncated).
+        Never dilute a specific new query with multiple full old turns.
+        """
+        if not history or not cls._has_coreference(query):
             return query
+
+        entity = cls._find_entity_in_history(history)
+        if entity:
+            return f"{entity} {query}"
+
+        # Fallback: prepend last user turn, capped to 120 chars
         last_user = None
         for m in reversed(history):
-            if m.get("role") == "user":
-                last_user = (m.get("content") or "").strip()
+            if m.get("role") == "user" and (m.get("content") or "").strip():
+                last_user = m["content"].strip()
                 break
         if not last_user:
             return query
+        if len(last_user) > 120:
+            last_user = last_user[-120:]
         return f"{last_user} {query}"
+
+    # ---------- History filtering for the LLM ----------
+    @staticmethod
+    def _filter_history_for_llm(
+        history: Optional[List[Dict[str, str]]],
+        language: str,
+        max_messages: int = 4,
+    ) -> Optional[List[Dict[str, str]]]:
+        """
+        Keep only the last max_messages that match the current query language
+        (to avoid cross-language prompt pollution and save tokens).
+        """
+        if not history:
+            return None
+
+        def _is_arabic(text: str) -> bool:
+            return len(_AR_CHARS.findall(text)) >= len(_LATIN_CHARS.findall(text))
+
+        filtered: List[Dict[str, str]] = []
+        for m in history:
+            content = m.get("content") or ""
+            if language == "ar" and _is_arabic(content):
+                filtered.append(m)
+            elif language == "en" and not _is_arabic(content):
+                filtered.append(m)
+
+        return filtered[-max_messages:] if filtered else None
 
     # ---------- Stage 1: prepare ----------
     def prepare(
@@ -135,12 +227,12 @@ class Generator:
     ) -> PreparedGeneration:
         timing: Dict[str, float] = {}
 
-        # 1) Routing (on the ORIGINAL query)
+        # 1) History-aware routing
         t0 = time.perf_counter()
-        decision: RouteDecision = self.router.route(query)
+        decision: RouteDecision = self.router.route(query, history=history)
         timing["router_ms"] = (time.perf_counter() - t0) * 1000
 
-        # 2) Short-circuit paths (greeting / out_of_scope) — no retrieval
+        # 2) Short-circuit paths
         if not decision.needs_retrieval:
             t_pr = time.perf_counter()
             messages = self.prompt_builder.build(decision, query, context=None)
@@ -150,7 +242,11 @@ class Generator:
                 route=decision.to_dict(),
                 sources=[],
                 messages=messages,
-                context_stats={"num_chunks": 0, "total_chars": 0, "dropped_by_score": 0},
+                context_stats={
+                    "num_chunks": 0,
+                    "total_chars": 0,
+                    "dropped_by_score": 0,
+                },
                 timing_ms=timing,
                 needs_retrieval=False,
             )
@@ -167,7 +263,9 @@ class Generator:
         timing["retrieval_ms"] = (time.perf_counter() - t_ret) * 1000
 
         t_rr = time.perf_counter()
-        reranked = self.reranker.rerank(retrieval_query, candidates, top_k=decision.top_k)
+        reranked = self.reranker.rerank(
+            retrieval_query, candidates, top_k=decision.top_k
+        )
         timing["rerank_ms"] = (time.perf_counter() - t_rr) * 1000
 
         t_ctx = time.perf_counter()
@@ -175,8 +273,9 @@ class Generator:
         timing["context_ms"] = (time.perf_counter() - t_ctx) * 1000
 
         t_pr = time.perf_counter()
+        llm_history = self._filter_history_for_llm(history, decision.language)
         messages = self.prompt_builder.build(
-            decision, query, context=ctx, history=history
+            decision, query, context=ctx, history=llm_history
         )
         timing["prompt_ms"] = (time.perf_counter() - t_pr) * 1000
 
@@ -262,14 +361,8 @@ class Generator:
         bm25: BM25Retriever,
         history: Optional[List[Dict[str, str]]] = None,
     ) -> Iterator[Tuple[str, Union[str, GenerationResult]]]:
-        """
-        Yield events:
-            ("token", str)             — incremental answer text
-            ("result", GenerationResult) — final result with citations/sources
-        """
         prepared = self.prepare(query, dense, bm25, history)
 
-        # Estimate prompt token count with the model's tokenizer
         prompt_tokens = sum(
             self.llm.count_tokens(m.get("content", "")) for m in prepared.messages
         )
@@ -291,7 +384,7 @@ class Generator:
             answer,
             llm_ms,
             prompt_tokens,
-            n_chunks,   # approximation: ~1 chunk per token
+            n_chunks,
             "stop",
         )
         yield ("result", result)

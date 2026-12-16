@@ -5,7 +5,9 @@ Turn reranked retrieval results into a clean, citation-ready context
 for the LLM.
 
 Responsibilities:
-  - Drop candidates below the router's min_rerank_score.
+  - Drop candidates below the router's min_rerank_score, while always
+    keeping at least the top-2 candidates when available (guards against
+    overly aggressive filtering on multi-part / follow-up queries).
   - Enforce source diversity when multi_doc=True (e.g. comparisons).
   - Format each kept chunk with a numbered source tag [S1], [S2], ...
   - Respect a maximum context length in characters.
@@ -82,11 +84,18 @@ class ContextBuilder:
                 dropped_by_score=0,
             )
 
-        # 1) Filter by score threshold
+        # 1) Filter by score threshold, but always keep at least the top 2
+        #    available candidates so follow-ups / multi-part queries do not
+        #    end up with a single context chunk.
         kept = [r for r in reranked if r["score"] >= decision.min_rerank_score]
         dropped = len(reranked) - len(kept)
 
-        # 2) Fallback if everything got filtered out
+        min_keep = min(2, len(reranked))
+        if len(kept) < min_keep:
+            kept = reranked[:min_keep]
+            dropped = len(reranked) - len(kept)
+
+        # 2) Safety fallback if threshold logic produced an empty list
         if not kept and self.fallback_to_top1:
             kept = reranked[:1]
 
